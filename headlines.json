@@ -48,20 +48,20 @@
         "category": " সুস্থতা"
     },
     {
-        "title": "ক্ষমতা হারানোর শঙ্কায় নেতানিয়াহু, অপেক্ষা ‘অলৌকিক কিছুর’",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/j4f4a3t0\/netaniahu.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-11-29 06:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/middle-east\/h91rclpcqq",
-        "category": "মধ্যপ্রাচ্য"
-    },
-    {
         "title": "আনন্দ-উচ্ছ্বাসে শিক্ষাবর্ষের বিদায়",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/4pd0sv17\/1.-RangpurEnd-of-school-celebrationclass-partyprimary-schoolchildrens-joy29112026.JPG",
         "source": "Prothom Alo",
         "time": "2026-11-29 06:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/6deesb9vjz",
         "category": "bangladesh"
+    },
+    {
+        "title": "ক্ষমতা হারানোর শঙ্কায় নেতানিয়াহু, অপেক্ষা ‘অলৌকিক কিছুর’",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/j4f4a3t0\/netaniahu.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-11-29 06:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/middle-east\/h91rclpcqq",
+        "category": "মধ্যপ্রাচ্য"
     },
     {
         "title": "ঢাকা-চট্টগ্রাম মহাসড়কে চার গাড়ির সংঘর্ষ, আহত অন্তত ৩০",
@@ -504,14 +504,6 @@
         "category": "bangladesh"
     },
     {
-        "title": "এআইয়ের কারণে এনক্রিপশন প্রযুক্তির নিরপত্তা কি অকার্যকর হয়ে যাচ্ছে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-28\/r0xdws6u\/AI-.reuters.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-11-29 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/technology\/cyberworld\/2z76dm9m9e",
-        "category": "সাইবারজগত"
-    },
-    {
         "title": "কলেজছাত্রের কমলা–মাল্টার বাগান, এ বছর প্রথম দিনেই বিক্রি ২৫ হাজার টাকা",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-28\/ct2s5utz\/Orange-1.jpg",
         "source": "Prothom Alo",
@@ -526,6 +518,14 @@
         "time": "2026-11-29 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/world\/dmvce4fo46",
         "category": "বিশ্ব"
+    },
+    {
+        "title": "এআইয়ের কারণে এনক্রিপশন প্রযুক্তির নিরপত্তা কি অকার্যকর হয়ে যাচ্ছে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-28\/r0xdws6u\/AI-.reuters.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-11-29 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/technology\/cyberworld\/2z76dm9m9e",
+        "category": "সাইবারজগত"
     },
     {
         "title": "‘তোকে ঢাকা শহরের যেখানেই পাব, গুলি করব’—কায়সারের ধাওয়ায় প্রাণভয় ছোট মুন্নার",
