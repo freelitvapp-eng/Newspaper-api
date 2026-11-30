@@ -32,6 +32,14 @@
         "category": "খেলা"
     },
     {
+        "title": "প্রার্থীর বুদ্ধি ও ব্যক্তিত্ব যাচাইয়ে সাক্ষাৎকারে যে ১০ প্রশ্ন করেন নিয়োগকর্তারা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo\/import\/media\/2018\/02\/23\/5d225c914882753b4ff2fa911e136eda-5a904c2b2926a.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 06:23:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/chakri\/chakri-interview\/6c0us4x9e7",
+        "category": "সাক্ষাৎকার"
+    },
+    {
         "title": "জিপিএ-৫ পাওয়া শিক্ষার্থীদের সংবর্ধনা দিল ছাত্রকল্যাণ ট্রাস্ট",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/11\/30\/2418335fc84a3b05239a0169f167a7f2-6b0d13ce79200.jpg?jadewits_media_id=325609",
         "source": "Ittefaq",
@@ -88,14 +96,6 @@
         "category": "International"
     },
     {
-        "title": "মোদি-শাহ জুটি ফের বোঝালেন রাজনীতি  ‘সম্ভাবনার শিল্প’",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/u8a1jmbp\/modamit.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 06:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/91kyqavqbn",
-        "category": "কলাম"
-    },
-    {
         "title": "এক সপ্তাহে প্রযুক্তিদুনিয়ায় এত বিপর্যয় কেন? হ্যাকিং, এআই নাকি সিস্টেমের দুর্বলতা?",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/zepr0i1v\/WEB.jpg",
         "source": "Prothom Alo",
@@ -118,6 +118,14 @@
         "time": "2026-11-30 06:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/fun\/vpvz6xrlfx",
         "category": "রস+আলো"
+    },
+    {
+        "title": "মোদি-শাহ জুটি ফের বোঝালেন রাজনীতি  ‘সম্ভাবনার শিল্প’",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/u8a1jmbp\/modamit.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 06:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/91kyqavqbn",
+        "category": "কলাম"
     },
     {
         "title": "সৌদি আরবের নিরাপত্তায় সেনা পাঠাচ্ছে পাকিস্তান",
@@ -320,20 +328,20 @@
         "category": "অপরাধ"
     },
     {
-        "title": "যশোরে চাহিদার তুলনায় সারের বরাদ্দ কম, দুশ্চিন্তায় কৃষক",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/uujypzta\/WhatsApp-Image-2026-11-29-at-18.34.18.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 04:30:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/ypaf7iwud5",
-        "category": "জেলা"
-    },
-    {
         "title": "যেভাবে এক হাজার কর্মীকে কোটিপতি বানিয়েছে একটি কোম্পানি, কীভাবে সম্ভব হলো",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/fmd0sreu\/WhatsApp-Image-2026-11-29-at-10.56.27-PM.jpeg",
         "source": "Prothom Alo",
         "time": "2026-11-30 04:30:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/business\/world-business\/3xniphdqqt",
         "category": "বিশ্ববাণিজ্য"
+    },
+    {
+        "title": "যশোরে চাহিদার তুলনায় সারের বরাদ্দ কম, দুশ্চিন্তায় কৃষক",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/uujypzta\/WhatsApp-Image-2026-11-29-at-18.34.18.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 04:30:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/ypaf7iwud5",
+        "category": "জেলা"
     },
     {
         "title": "ঢাবি আইবিএতে এমবিএ পড়াশোনা, ২.৫০ জিপিএতে আবেদন, প্রস্তুতি নেবেন যেভাবে ",
@@ -368,14 +376,6 @@
         "category": "জীবনযাপন"
     },
     {
-        "title": "হেমন্তের প্রকৃতির রূপ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/ru7sptic\/1.-Rangamatiarrival-of-wintermorning-suncloudsthe-skynature30112026.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/316ln8d4jy",
-        "category": "bangladesh"
-    },
-    {
         "title": "শেখ হাসিনার মৃত্যু ও রুমিন ফারহানার ভাইরাল ভিডিওর নেপথ্যে কী | ফ্যাক্ট চেক",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/3j2mqzjd\/WEB.jpg",
         "source": "Prothom Alo",
@@ -400,6 +400,14 @@
         "category": "treatise"
     },
     {
+        "title": "হেমন্তের প্রকৃতির রূপ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/ru7sptic\/1.-Rangamatiarrival-of-wintermorning-suncloudsthe-skynature30112026.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/316ln8d4jy",
+        "category": "bangladesh"
+    },
+    {
         "title": "ইউরোপ–আমেরিকার বাজারে সিলেটের সবজি",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/h5s8xeps\/sylhetdh048620261124sylhet-photo-35.jpg",
         "source": "Prothom Alo",
@@ -408,20 +416,20 @@
         "category": "জেলা"
     },
     {
-        "title": "৫০০ বছরের পুরোনো গাছ ‘কিং জারাহ’ কাটার চেষ্টা দুর্বৃত্তদের, বাঁচানোর কাজ চলছে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/41fcd8cx\/1060.png",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 04:00:00",
-        "newsUrl": "https:\/\/www.kishoralo.com\/feature\/h2cvo2zunm",
-        "category": "feature"
-    },
-    {
         "title": "নীল কাজল আর রঙিন মিনি ড্রেসে ওয়ামিকার চমক",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/6n15rau4\/hero2vertical2.jpg",
         "source": "Prothom Alo",
         "time": "2026-11-30 04:00:00",
         "newsUrl": "https:\/\/www.haal.fashion\/celeb\/look\/0rr4ko91tc",
         "category": "লুক"
+    },
+    {
+        "title": "৫০০ বছরের পুরোনো গাছ ‘কিং জারাহ’ কাটার চেষ্টা দুর্বৃত্তদের, বাঁচানোর কাজ চলছে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/41fcd8cx\/1060.png",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 04:00:00",
+        "newsUrl": "https:\/\/www.kishoralo.com\/feature\/h2cvo2zunm",
+        "category": "feature"
     },
     {
         "title": "মুন্সিগঞ্জে মধ্যরাতে গাছ ফেলে মহাসড়ক অবরোধ, রামদা দেখিয়ে পুলিশের টহল দলকে হুমকি",
@@ -512,6 +520,14 @@
         "category": "বিশ্ব"
     },
     {
+        "title": "এক ভারতীয় ক্রিকেটারের জন্য ছুটে গিয়েছিলেন পাকিস্তানের চার অধিনায়ক",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/7c2vc01w\/BISHAN-SINGH-BEDI-intikhab-alam-CROP.webp",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 03:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/ewb06rt8e0",
+        "category": "ক্রিকেট"
+    },
+    {
         "title": "ছোটকাগজের আলো: বাংলা কবিতায় লিটল ম্যাগাজিনের অতীত, বর্তমান ও ভবিষ্যৎ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/9y95j88d\/Onnoalo-2.jpg",
         "source": "Prothom Alo",
@@ -534,14 +550,6 @@
         "time": "2026-11-30 03:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/bi977ck3e2",
         "category": "bangladesh"
-    },
-    {
-        "title": "এক ভারতীয় ক্রিকেটারের জন্য ছুটে গিয়েছিলেন পাকিস্তানের চার অধিনায়ক",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/7c2vc01w\/BISHAN-SINGH-BEDI-intikhab-alam-CROP.webp",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 03:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/ewb06rt8e0",
-        "category": "ক্রিকেট"
     },
     {
         "title": "কাচের জার ও বাক্সে ৪৩৫ প্রজাতির সামুদ্রিক প্রাণী, যেতে পারেন সেন্ট মার্টিনের এই জাদুঘরে",
@@ -576,20 +584,20 @@
         "category": "জেলা"
     },
     {
-        "title": "গোয়েন্দা মন্টু হোমস ও আপার প্রত্যাবর্তন ২.০",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-28\/i1mqth14\/01.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 02:30:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/fun\/r5m3ucaspz",
-        "category": "রস+আলো"
-    },
-    {
         "title": "রাষ্ট্রমালিকানাধীন ৬ ব্যাংকের খেলাপি ঋণ দেড় লাখ কোটি টাকা, আদায় না হওয়ার ৬ কারণ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo\/import\/media\/2019\/02\/04\/6b8f87848d1cecccc08ebb9ccf7ab1ae-5c57f5f61a088.jpg",
         "source": "Prothom Alo",
         "time": "2026-11-30 02:30:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/business\/bank\/nbclakrj41",
         "category": "ব্যাংক"
+    },
+    {
+        "title": "গোয়েন্দা মন্টু হোমস ও আপার প্রত্যাবর্তন ২.০",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-28\/i1mqth14\/01.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 02:30:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/fun\/r5m3ucaspz",
+        "category": "রস+আলো"
     },
     {
         "title": "হামলার লক্ষ্যবস্তু হতে পারে রাষ্ট্রীয় স্থাপনা, বিদ্যুৎ উপকেন্দ্র, ব্যাংক, নিরাপত্তা জোরদার ",
