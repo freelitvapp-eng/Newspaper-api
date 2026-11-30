@@ -320,14 +320,6 @@
         "category": "বাংলাদেশ"
     },
     {
-        "title": "এয়ার ফ্রায়ারে হাঁস পুড়িয়ে খেয়েছেন কখনো? দেখুন রেসিপি",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/owjzz6xp\/LABL6171.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 14:30:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/recipe\/g6kj4ezk5j",
-        "category": "রসনা"
-    },
-    {
         "title": "২৪ ঘণ্টার বিলাসবহুল ট্রেনযাত্রায় খরচ প্রায় ১ কোটি ৩০ লাখ টাকা!",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/hvv2qrq4\/web.jpg",
         "source": "Prothom Alo",
@@ -342,6 +334,14 @@
         "time": "2026-11-30 14:30:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/video\/entertainment\/ptxuc52m9w",
         "category": "Entertainment"
+    },
+    {
+        "title": "এয়ার ফ্রায়ারে হাঁস পুড়িয়ে খেয়েছেন কখনো? দেখুন রেসিপি",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/owjzz6xp\/LABL6171.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 14:30:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/recipe\/g6kj4ezk5j",
+        "category": "রসনা"
     },
     {
         "title": "বাবার অজান্তে প্রাইভেট কার নিয়ে বের হয়েছিল কিশোর, উল্টে পড়ল ধানখেতে",
@@ -568,20 +568,20 @@
         "category": "নিয়োগ"
     },
     {
-        "title": "অভিনয় নাকি উপস্থাপনা—কোনটি বেশি টানে স্বাগতা ঐশীকে?",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/q1z2fvr6\/Screenshot-2026-11-30-192313.png",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 13:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/cafelive\/k9wuz4ikj0",
-        "category": "Cafelive"
-    },
-    {
         "title": "আল্লাহ যে ৯ ধরনের মানুষকে অপছন্দ করেন",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/xdfi8gf0\/pexels-indraprojectsofficial-28716477.jpg",
         "source": "Prothom Alo",
         "time": "2026-11-30 13:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/religion\/islam\/1r6lmbccja",
         "category": "ইসলাম"
+    },
+    {
+        "title": "অভিনয় নাকি উপস্থাপনা—কোনটি বেশি টানে স্বাগতা ঐশীকে?",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/q1z2fvr6\/Screenshot-2026-11-30-192313.png",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 13:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/cafelive\/k9wuz4ikj0",
+        "category": "Cafelive"
     },
     {
         "title": "গায়ে সোনালি পোশাক, মুখে সোনালি রং—কী বার্তা দিচ্ছেন আল আমিন?",
