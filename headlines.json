@@ -1,11 +1,27 @@
 [
     {
+        "title": "ওয়ানডে সিরিজ জিততে চান তাসকিন",
+        "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/11\/30\/4520e45dbfaae54b7e6485bf956a16ac-6b0cde8d3f545.jpg?jadewits_media_id=325567",
+        "source": "Ittefaq",
+        "time": "2026-11-30 02:26:01",
+        "newsUrl": "https:\/\/www.ittefaq.com.bd\/823657\/%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%A8%E0%A6%A1%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%9C-%E0%A6%9C%E0%A6%BF%E0%A6%A4%E0%A6%A4%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%A8-%E0%A6%A4%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A6%BF%E0%A6%A8",
+        "category": "খেলা"
+    },
+    {
         "title": "হুথিদের ছোড়া একাধিক ড্রোন-ক্ষেপণাস্ত্র প্রতিহত করলো সৌদি জোট",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/11\/02\/7ec774f38e8e7aac66c4a7dc056dc34f-6ae845cd4e3b4.jpg?jadewits_media_id=320411",
         "source": "Ittefaq",
         "time": "2026-11-30 02:22:58",
         "newsUrl": "https:\/\/www.ittefaq.com.bd\/823656\/%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A7%8B%E0%A7%9C%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A7%E0%A6%BF%E0%A6%95-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B9%E0%A6%A4",
         "category": "বিশ্ব সংবাদ"
+    },
+    {
+        "title": "মানচিত্র",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/qvx7o2iq\/WhatsApp-Image-2026-11-29-at-9.46.24-PM.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 02:15:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/onnoalo\/poem\/cvyt1qentk",
+        "category": "poem"
     },
     {
         "title": "চেনা দীঘির অচেনা রূপ , শুভ্র সাজে আবেদন ছড়ালেন অভিনেত্রী",
@@ -32,22 +48,6 @@
         "category": "নিয়োগ"
     },
     {
-        "title": "পাকিস্তানের নেটফ্লিক্স প্রেমের গল্প নিয়ে ভারত ভীত কেন",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/xfc5dg23\/Jo-Bachay-Hain-Sang-Samait-Lo-696x392.avif",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/jqs7aahf4m",
-        "category": "কলাম"
-    },
-    {
-        "title": "কাতার বিশ্বকাপের নকআউট আজ থেকে: সবচেয়ে বড় আকর্ষণ আর্জেন্টিনা-মেক্সিকো",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/wgu2f8tc\/imgi31Denmark-v-Argentina-FIFA-U-17-World-Cup-Qatar-2026.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/football\/4q5coez5fx",
-        "category": "ফুটবল"
-    },
-    {
         "title": "খেলার মাঠের জন্য কেউ দিলেন চাল, কেউ টাকা, কেউবা জমি",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/47ydlkda\/tangail%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7.jpg",
         "source": "Prothom Alo",
@@ -64,14 +64,6 @@
         "category": "টেলিভিশন"
     },
     {
-        "title": "যুক্তরাষ্ট্রের যে ১৫ কলেজের স্নাতকেরা বছরে লাখ ডলার আয় করেন ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2025-10-05\/a73d15xt\/WhatsApp-Image-2025-10-05-at-13.09.31.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/education\/higher-education\/utxkwzbpy5",
-        "category": "উচ্চশিক্ষা"
-    },
-    {
         "title": "দেশে আবার হুপিং কাশি, যেসব লক্ষণ দেখলে সতর্ক হবেন",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-08-23\/3tvhjqoc\/kid-health-thumb.jpg",
         "source": "Prothom Alo",
@@ -80,12 +72,36 @@
         "category": " সুস্থতা"
     },
     {
+        "title": "পাকিস্তানের নেটফ্লিক্স প্রেমের গল্প নিয়ে ভারত ভীত কেন",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/xfc5dg23\/Jo-Bachay-Hain-Sang-Samait-Lo-696x392.avif",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/jqs7aahf4m",
+        "category": "কলাম"
+    },
+    {
+        "title": "কাতার বিশ্বকাপের নকআউট আজ থেকে: সবচেয়ে বড় আকর্ষণ আর্জেন্টিনা-মেক্সিকো",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/wgu2f8tc\/imgi31Denmark-v-Argentina-FIFA-U-17-World-Cup-Qatar-2026.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/football\/4q5coez5fx",
+        "category": "ফুটবল"
+    },
+    {
         "title": "নভেম্বরের বৃষ্টি, ভালোবাসা আর বিচ্ছেদের গল্প ‘নভেম্বর রেইন’ ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/ub73spq3\/WEB-.jpg",
         "source": "Prothom Alo",
         "time": "2026-11-30 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/video\/entertainment\/fsbjtdm3ak",
         "category": "Entertainment"
+    },
+    {
+        "title": "যুক্তরাষ্ট্রের যে ১৫ কলেজের স্নাতকেরা বছরে লাখ ডলার আয় করেন ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2025-10-05\/a73d15xt\/WhatsApp-Image-2025-10-05-at-13.09.31.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/education\/higher-education\/utxkwzbpy5",
+        "category": "উচ্চশিক্ষা"
     },
     {
         "title": "ডিএইচএস নিয়ে এল ৩৪ লাখ টাকায় দেশে তৈরি চাঙ্গানের নতুন গাড়ি",
@@ -120,6 +136,22 @@
         "category": "রাজধানী"
     },
     {
+        "title": "আমার কি বিয়ে হবে না?",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/x5vgyxv5\/amamr-biye-web.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 01:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/fun\/kkcb368pr8",
+        "category": "রস+আলো"
+    },
+    {
+        "title": "আজ টিভিতে যা দেখবেন (৩০ নভেম্বর ২০২৬)",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/4rscul0m\/WhatsApp-Image-2025-09-07-at-18.46.345cffd0da.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-11-30 01:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/4lpkzzdxrz",
+        "category": "খেলা"
+    },
+    {
         "title": "বিড়াল জিহ্বা দিয়ে দেহ পরিষ্কার করেও অসুস্থ হয় না কেন",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/rqhkjmld\/imagecd56b56d.jpg",
         "source": "Prothom Alo",
@@ -150,22 +182,6 @@
         "time": "2026-11-30 01:00:00",
         "newsUrl": "https:\/\/www.kishoralo.com\/feature\/3coqwrlby9",
         "category": "feature"
-    },
-    {
-        "title": "আমার কি বিয়ে হবে না?",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/x5vgyxv5\/amamr-biye-web.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 01:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/fun\/kkcb368pr8",
-        "category": "রস+আলো"
-    },
-    {
-        "title": "আজ টিভিতে যা দেখবেন (৩০ নভেম্বর ২০২৬)",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-29\/4rscul0m\/WhatsApp-Image-2025-09-07-at-18.46.345cffd0da.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-11-30 01:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/4lpkzzdxrz",
-        "category": "খেলা"
     },
     {
         "title": "জাতীয় পাখি দোয়েলও আজ নিরাপদ নয়",
@@ -224,11 +240,11 @@
         "category": "রাজধানী"
     },
     {
-        "title": "শিল্পকলা একাডেমির নতুন ডিজি গীতিকবি শিবলী, ৭ পরিচালক নিয়োগ",
-        "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/11\/30\/4cc203c2fdd05ceb24f3c14fd57be5be-6b0c92a371c07.jpg?jadewits_media_id=325562",
-        "source": "Ittefaq",
-        "time": "2026-11-29 21:12:00",
-        "newsUrl": "https:\/\/www.ittefaq.com.bd\/823651\/%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%95%E0%A6%B2%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%A1%E0%A6%BF%E0%A6%9C%E0%A6%BF-%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%AC%E0%A6%BF-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%B2%E0%A7%80-%E0%A7%AD",
-        "category": "বিনোদন"
+        "title": "স্পেনে ডানপন্থীদের জয়, পরাজয় মেনে সানচেজ বললেন, শিগগিরই ফিরে আসবেন ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-30\/t9on9d5l\/53ac52b9-c69a-4b98-8aab-e926896cafb4.jpg.webp",
+        "source": "Prothom Alo",
+        "time": "2026-11-29 21:44:25",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/europe\/y5lat3tsh4",
+        "category": "ইউরোপ"
     }
 ]
