@@ -232,14 +232,6 @@
         "category": "বাংলাদেশ"
     },
     {
-        "title": "গুমাই বিলে ধান ঘরে তোলার উৎসব",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-04\/a4gn1ab7\/Chittagongfoodsowrav1.JPG",
-        "source": "Prothom Alo",
-        "time": "2026-12-05 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/suukp3o6xa",
-        "category": "bangladesh"
-    },
-    {
         "title": "বন্য প্রাণীদের চলাচলে সবচেয়ে বড় সেতু",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-04\/aiqi91gn\/Wallis%E2%80%93Annenberg%E2%80%93wildlife%E2%80%93crossing.jpg",
         "source": "Prothom Alo",
@@ -270,6 +262,14 @@
         "time": "2026-12-05 04:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/5i2v6f38gr",
         "category": "জেলা"
+    },
+    {
+        "title": "গুমাই বিলে ধান ঘরে তোলার উৎসব",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-04\/a4gn1ab7\/Chittagongfoodsowrav1.JPG",
+        "source": "Prothom Alo",
+        "time": "2026-12-05 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/suukp3o6xa",
+        "category": "bangladesh"
     },
     {
         "title": "বগুড়ায় গেছেন প্রধানমন্ত্রী",
@@ -496,22 +496,6 @@
         "category": "ইসলাম"
     },
     {
-        "title": "ঘোড়দৌড় ঘিরে গ্রামজুড়ে উৎসব",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-04\/9lnqhn7h\/Horse-Race-2.JPG",
-        "source": "Prothom Alo",
-        "time": "2026-12-05 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/juo8fudbts",
-        "category": "bangladesh"
-    },
-    {
-        "title": "জেব্রা ক্রসিংয়ের দাগের পেছনে আছে যে ইতিহাস",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-04\/082rgekk\/WB.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-05 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/ingieqflg6",
-        "category": "International"
-    },
-    {
         "title": "রাশিয়ার হাইব্রিড যুদ্ধ, এবার কি পাল্টা আঘাত হানবে ইউরোপ ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2025-01-18\/70oivngn\/Last-Pic.jpg",
         "source": "Prothom Alo",
@@ -544,6 +528,22 @@
         "category": "মধ্যপ্রাচ্য"
     },
     {
+        "title": "ঘোড়দৌড় ঘিরে গ্রামজুড়ে উৎসব",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-04\/9lnqhn7h\/Horse-Race-2.JPG",
+        "source": "Prothom Alo",
+        "time": "2026-12-05 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/juo8fudbts",
+        "category": "bangladesh"
+    },
+    {
+        "title": "জেব্রা ক্রসিংয়ের দাগের পেছনে আছে যে ইতিহাস",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-04\/082rgekk\/WB.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-05 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/ingieqflg6",
+        "category": "International"
+    },
+    {
         "title": "যুক্তরাষ্ট্রের প্রস্তাবে আবার ভেটো ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-04\/2bodxsgz\/Capture.PNG",
         "source": "Prothom Alo",
@@ -574,14 +574,6 @@
         "time": "2026-12-04 21:32:34",
         "newsUrl": "https:\/\/www.prothomalo.com\/world\/europe\/emxpwg0mxv",
         "category": "ইউরোপ"
-    },
-    {
-        "title": "পাহাড়ে থামছে না সশস্ত্র হামলা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-04\/xj17rjrf\/Capture.PNG",
-        "source": "Prothom Alo",
-        "time": "2026-12-04 20:51:24",
-        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/kfhqyn0pnr",
-        "category": "জেলা"
     },
     {
         "title": "শীর্ষে ইভান, স্পটিফাইতে হাবিব–অর্ণব কত নম্বরে",
