@@ -136,20 +136,20 @@
         "category": "সারাদেশ"
     },
     {
-        "title": "১০ লাখ ডলার বিনিয়োগ আনলেই পাবেন সাড়ে ১২ হাজার ডলার, আবেদন করবেন কীভাবে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-06\/vvheqk2x\/WhatsApp_Image_2026_12_06_at_7_27_00_PM.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-06 17:30:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/business\/economics\/1mq8j1lea8",
-        "category": "অর্থনীতি"
-    },
-    {
         "title": "আমদানির জন্য ডলার চাইলে কোনো গ্রাহককে ফেরানো যাবে না",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2020-09\/ad99bbfd-89a1-40f6-9f0a-c256701b8c90\/bangladesh_bank.png",
         "source": "Prothom Alo",
         "time": "2026-12-06 17:30:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/business\/bank\/8fk0246r2w",
         "category": "ব্যাংক"
+    },
+    {
+        "title": "১০ লাখ ডলার বিনিয়োগ আনলেই পাবেন সাড়ে ১২ হাজার ডলার, আবেদন করবেন কীভাবে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-06\/vvheqk2x\/WhatsApp_Image_2026_12_06_at_7_27_00_PM.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-06 17:30:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/business\/economics\/1mq8j1lea8",
+        "category": "অর্থনীতি"
     },
     {
         "title": "জিম্মিদের ফেরাতে কেএনএফের সঙ্গে সরকারের আলোচনা শুরু, ক্ষতি করলে ভয়াবহ পরিণতির হুঁশিয়ারি",
@@ -424,22 +424,6 @@
         "category": "পাঠক-নাগরিক"
     },
     {
-        "title": "শিক্ষাঙ্গনের গণতান্ত্রিক পরিবেশ হুমকির মুখে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-04\/ibrtwkzh\/2.avif",
-        "source": "Prothom Alo",
-        "time": "2026-12-06 14:56:50",
-        "newsUrl": "https:\/\/www.prothomalo.com\/politics\/bndh04s1bd",
-        "category": "রাজনীতি"
-    },
-    {
-        "title": "শুভেন্দু অধিকারীর বক্তব্যের তীব্র নিন্দায় সিপিবি, বলল ‘সরকারকে কূটনৈতিক প্রতিবাদ জানাতে হবে’",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2023-08\/867168da-7a6b-4779-9f11-e68fa9105fd9\/prothomalo_bangla_2023_03_b1542036_69c5_4c3e_9706_9038561f85b3_1__cpb_logo.webp",
-        "source": "Prothom Alo",
-        "time": "2026-12-06 14:52:03",
-        "newsUrl": "https:\/\/www.prothomalo.com\/politics\/q3d5hx5da7",
-        "category": "রাজনীতি"
-    },
-    {
         "title": "পুলিশে চাকরি পেল ছেলে, হাসি ফুটল নিরাপত্তাকর্মী বাবা আর পোশাকশ্রমিক মায়ের সংসারে",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-06\/87hdl6au\/cumilla4.jpeg",
         "source": "Prothom Alo",
@@ -456,11 +440,19 @@
         "category": "ক্রিকেট"
     },
     {
-        "title": "পয়েন্ট খোয়াল ১০ জনের রিয়াল, বার্সেলোনার সঙ্গে ব্যবধান ৮ পয়েন্টের",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-06\/wwr4sbz7\/2026-12-06T172323Z1777402778UP1EMC61CAYLWRTRMADP3SOCCER-SPAIN-ATH-RMA.JPG",
+        "title": "টানা পঞ্চম ড্র আর্সেনালের, জিততে পারেনি রিয়াল মাদ্রিদও",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-06\/6ncwgmt0\/2026-12-06T183344Z1935880697UP1EMC61FK6S1RTRMADP3SOCCER-ENGLAND-TOT-ARS.JPG",
         "source": "Prothom Alo",
         "time": "2026-11-22 06:10:11",
         "newsUrl": "https:\/\/www.prothomalo.com\/sports\/gs2zxjmn4b",
         "category": "খেলা"
+    },
+    {
+        "title": "হৃদ্​রোগে আক্রান্ত হওয়ার পর স্বাভাবিক জীবনে ফেরার উপায় ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2021-07\/ff8e8172-fbfa-49c4-b1cc-62ccd8464988\/4d1b42f7_28f6_431c_a574_22c3a4765386.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-10-01 12:10:42",
+        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/health\/5uhp9hxdg4",
+        "category": " সুস্থতা"
     }
 ]
