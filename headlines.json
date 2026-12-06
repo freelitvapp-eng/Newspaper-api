@@ -448,14 +448,6 @@
         "category": "bangladesh"
     },
     {
-        "title": "পশ্চিম পাকিস্তান বাঁচাতে মরিয়া হোয়াইট হাউস",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo\/import\/media\/2014\/10\/26\/1d0e668c1d69b8ca740bc6b87ed4c91a-5.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-06 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/na08lpvif3",
-        "category": "বাংলাদেশ"
-    },
-    {
         "title": "বাপ-দাদার ঐতিহ্য আঁকড়ে আছে অর্ধশতাধিক পরিবার",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-05\/jc3kgbm1\/WEB.jpg",
         "source": "Prothom Alo",
@@ -472,6 +464,14 @@
         "category": "সম্পর্ক"
     },
     {
+        "title": "ভারতে কেন পাকিস্তানি নাটক–সিরিজের জনপ্রিয়তা বাড়ছে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-27\/rz4ouhhs\/The-setting.png",
+        "source": "Prothom Alo",
+        "time": "2026-12-06 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/mfkt1ch842",
+        "category": "কলাম"
+    },
+    {
         "title": "প্রেসিডেন্ট হলে পোপের কথায় চলবেন, কেনেডিকে নিয়ে কেন উঠেছিল এমন প্রশ্ন",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-05\/h9jq393w\/JFK-US-1.jpg",
         "source": "Prothom Alo",
@@ -480,12 +480,12 @@
         "category": "যুক্তরাষ্ট্র"
     },
     {
-        "title": "ভারতে কেন পাকিস্তানি নাটক–সিরিজের জনপ্রিয়তা বাড়ছে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-27\/rz4ouhhs\/The-setting.png",
+        "title": "পশ্চিম পাকিস্তান বাঁচাতে মরিয়া হোয়াইট হাউস",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo\/import\/media\/2014\/10\/26\/1d0e668c1d69b8ca740bc6b87ed4c91a-5.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-06 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/mfkt1ch842",
-        "category": "কলাম"
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/na08lpvif3",
+        "category": "বাংলাদেশ"
     },
     {
         "title": "আধিপত্যবাদের বলয় থেকে সার্বভৌম বাংলাদেশে উত্তরণ",
