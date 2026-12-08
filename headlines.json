@@ -448,14 +448,6 @@
         "category": "bangladesh"
     },
     {
-        "title": "নবাববাড়ির দুষ্প্রাপ্য অ্যালবামের খোঁজে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/f20v2ujc\/WhatsApp-Image-2026-12-07-at-10.19.33-PM.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-08 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/onnoalo\/treatise\/v0axnwvsbv",
-        "category": "treatise"
-    },
-    {
         "title": "প্রত্যন্ত গ্রামের স্থাপত্য পেল আড়াই কোটি টাকা পুরস্কার, দেখতে কেমন এটি?",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/k2655cok\/WEB.jpg",
         "source": "Prothom Alo",
@@ -470,6 +462,14 @@
         "time": "2026-12-08 04:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/relation\/u22tyuwkp5",
         "category": "সম্পর্ক"
+    },
+    {
+        "title": "নবাববাড়ির দুষ্প্রাপ্য অ্যালবামের খোঁজে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/f20v2ujc\/WhatsApp-Image-2026-12-07-at-10.19.33-PM.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-08 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/onnoalo\/treatise\/v0axnwvsbv",
+        "category": "treatise"
     },
     {
         "title": "জাতীয় চিড়িয়াখানায় সিংহ-বাঘের জন্য প্রতিদিন কত কেজি মাংস লাগে",
@@ -552,12 +552,12 @@
         "category": "ক্রিকেট"
     },
     {
-        "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/vhid98om\/2.avif",
+        "title": "পাকিস্তানে ক্রিকেট দেখতে গিয়েছিলেন মার্কিন প্রেসিডেন্ট, এরপর যা হয়েছিল",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/c2s2yhyj\/62588965318302373265276114393665560386817732n.jpg",
         "source": "Prothom Alo",
-        "time": "2026-12-08 03:14:01",
-        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/oxdsehg6zw",
-        "category": "বাংলাদেশ"
+        "time": "2026-12-08 03:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/pm103xhcl6",
+        "category": "ক্রিকেট"
     },
     {
         "title": "বিপুল অর্থের মালিক, তারপরও কেন ব্যাংক থেকে ঋণ নেন অতিধনীরা",
@@ -566,14 +566,6 @@
         "time": "2026-12-08 03:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/business\/world-business\/wiy8s1v8h3",
         "category": "বিশ্ববাণিজ্য"
-    },
-    {
-        "title": "পাকিস্তানে ক্রিকেট দেখতে গিয়েছিলেন মার্কিন প্রেসিডেন্ট, এরপর যা হয়েছিল",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/c2s2yhyj\/62588965318302373265276114393665560386817732n.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-08 03:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/pm103xhcl6",
-        "category": "ক্রিকেট"
     },
     {
         "title": "টানা তৃতীয় দিনের মতো বিশ্বের সবচেয়ে দূষিত নগরী ঢাকা, ‘দুর্যোগপূর্ণ’ এক স্থান",
@@ -656,12 +648,36 @@
         "category": "ভর্তি"
     },
     {
+        "title": "পাবনা মানসিক হাসপাতালে এক রোগীর মারধরে আরেক রোগীর মৃত্যুর অভিযোগে মামলা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/knu8145y\/PabnaMental-1.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-07 06:03:22",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/7lz92cbq3l",
+        "category": "জেলা"
+    },
+    {
         "title": "যুক্তরাষ্ট্রে বিনা মূল্য পড়াশোনা, সুযোগ পাবেন বাংলাদেশের যে যে বিষয়ের শিক্ষার্থীরা",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2024-01\/c85a79e7-89bb-4b89-9989-64205083b6a8\/91.JPG",
         "source": "Prothom Alo",
         "time": "2026-12-07 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/education\/scholarship\/kaydryon0z",
         "category": "বৃত্তি"
+    },
+    {
+        "title": "‘অ্যাভেঞ্জার্স: ডুমসডে’র প্রচারে ক্রিস হেমসওয়ার্থের দিকে তেড়ে এলেন ব্যক্তি",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-06\/3k4k4itg\/WEB.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-06 13:11:09",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/entertainment\/ozb5gyy8wj",
+        "category": "Entertainment"
+    },
+    {
+        "title": "সরকারি সেবার ভোগান্তি কমাবে ‘সেবাসাথি’, জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের সৌমিত্রর উদ্যোগটি কাজ করবে কীভাবে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-06\/rm4en5ge\/2.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-06 10:07:53",
+        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/mycsiz4cho",
+        "category": "জীবনযাপন"
     },
     {
         "title": "নিউজিল্যান্ড মেয়েদের দলের দায়িত্ব নিলেন ওরাম",
