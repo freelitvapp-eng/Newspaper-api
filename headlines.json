@@ -8,6 +8,14 @@
         "category": "বিশ্ব সংবাদ"
     },
     {
+        "title": "ঝরে পড়া শিশুদের বিদ্যালয়মুখী করছে বেলালের বিদ্যালয়",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/74hfnyv8\/08dh_18_08122026_1.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-09 04:30:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/nfip7n0qvn",
+        "category": "জেলা"
+    },
+    {
         "title": "৯ কোটি বাজেটে আয় ৬ হাজার ৪শ কোটি টাকা, সাফল্যের পেছনের গল্প কী",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-07-04\/9tan838r\/87876713-7f42-41c2-bacf-3f03f8c2351b.jpg",
         "source": "Prothom Alo",
@@ -40,30 +48,6 @@
         "category": "জেলা"
     },
     {
-        "title": "ফ্যাশনে একের পর এক চমক দেখাচ্ছেন জেন্ডায়া",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/1awq5hks\/001.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-09 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/fashion\/zg5wgiflnw",
-        "category": "ফ্যাশন"
-    },
-    {
-        "title": "ওয়ানডেতে ৩৪ বার ধবলধোলাই বাংলাদেশ, রেকর্ড কি এটাই, কারাই বা সবচেয়ে বেশি ধবলধোলাই করেছে ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/c8bp0t47\/027701-01-02.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-09 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/ahk8e9k2ja",
-        "category": "ক্রিকেট"
-    },
-    {
-        "title": "চীনের দাক্সিয়া নদীর তলদেশে পাওয়া গেল অদ্ভুত এক গাছ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/xa4usm6u\/WEB.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-09 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/dz2a6jilpn",
-        "category": "International"
-    },
-    {
         "title": "পৃথিবীর ১০ ‘সুপারহিরো’ প্রাণী, যাদের ছাড়া মানুষ অচল!",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2025-09-08\/thdojwer\/00.jpg",
         "source": "Prothom Alo",
@@ -84,8 +68,32 @@
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/xa4usm6u\/WEB.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-09 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/dz2a6jilpn",
+        "category": "International"
+    },
+    {
+        "title": "চীনের দাক্সিয়া নদীর তলদেশে পাওয়া গেল অদ্ভুত এক গাছ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/xa4usm6u\/WEB.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-09 04:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/z061pduiqt",
         "category": "International"
+    },
+    {
+        "title": "ফ্যাশনে একের পর এক চমক দেখাচ্ছেন জেন্ডায়া",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/1awq5hks\/001.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-09 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/fashion\/zg5wgiflnw",
+        "category": "ফ্যাশন"
+    },
+    {
+        "title": "ওয়ানডেতে ৩৪ বার ধবলধোলাই বাংলাদেশ, রেকর্ড কি এটাই, কারাই বা সবচেয়ে বেশি ধবলধোলাই করেছে ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/c8bp0t47\/027701-01-02.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-09 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/ahk8e9k2ja",
+        "category": "ক্রিকেট"
     },
     {
         "title": "মেসি এখন ‘পুতুল–মেসি’, কেনা যাবে ১০ হাজারে",
@@ -344,14 +352,6 @@
         "category": "গোলটেবিল"
     },
     {
-        "title": "দুই ভিন্ন অল ব্ল্যাক লুকে নজর কাড়লেন অর্চিতা স্পর্শিয়া",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/m53trqpe\/hero4vertical1780x1140.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-09 02:00:00",
-        "newsUrl": "https:\/\/www.haal.fashion\/celeb\/look\/x1z7p3x9kj",
-        "category": "লুক"
-    },
-    {
         "title": "বিলের জলে বাউত উৎসব ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/1qh4yjr3\/1.-Pabna-fishing-Rahul-Beel-Baut-festival-wetland-beel09122026.jpg",
         "source": "Prothom Alo",
@@ -360,20 +360,36 @@
         "category": "bangladesh"
     },
     {
+        "title": "দুই ভিন্ন অল ব্ল্যাক লুকে নজর কাড়লেন অর্চিতা স্পর্শিয়া",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/m53trqpe\/hero4vertical1780x1140.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-09 02:00:00",
+        "newsUrl": "https:\/\/www.haal.fashion\/celeb\/look\/x1z7p3x9kj",
+        "category": "লুক"
+    },
+    {
+        "title": "পাকিস্তানের আলোচিত তামা–সোনার খনিতে হামলা কী বার্তা দিল ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/zuatvniq\/Reko-Dig-project-in-Balochistan.avif",
+        "source": "Prothom Alo",
+        "time": "2026-12-09 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/pk1265191l",
+        "category": "কলাম"
+    },
+    {
+        "title": "সমুদ্রে ভাসছে রহস্যময় জাহাজ, সবকিছু অক্ষত থাকলেও উধাও যাত্রীরা, কী ঘটেছিল তাঁদের ভাগ্যে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/grq5i327\/Mary-Celeste-AI.avif",
+        "source": "Prothom Alo",
+        "time": "2026-12-09 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/usa\/b1bfwihn9w",
+        "category": "যুক্তরাষ্ট্র"
+    },
+    {
         "title": "চঞ্চল চৌধুরী সিরিয়াল কিলার হিসেবে দুর্দান্ত, কিন্তু...",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/xaxjez4q\/images-4.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-09 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/ott\/j9ybw13hnz",
         "category": "ওটিটি"
-    },
-    {
-        "title": "পাকিস্তানে রেকো ডিক খনিতে হামলা কী বার্তা দিচ্ছে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/zuatvniq\/Reko-Dig-project-in-Balochistan.avif",
-        "source": "Prothom Alo",
-        "time": "2026-12-09 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/pk1265191l",
-        "category": "কলাম"
     },
     {
         "title": "হাওরপারের যে বাড়িতে কিচিরমিচিরে ঘুম ভাঙে, পাখির ডানায় সন্ধ্যা নামে",
@@ -390,14 +406,6 @@
         "time": "2026-12-09 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/fashion\/u9n3vftwyv",
         "category": "ফ্যাশন"
-    },
-    {
-        "title": "সমুদ্রে ভাসছে রহস্যময় জাহাজ, সবকিছু অক্ষত থাকলেও উধাও যাত্রীরা, কী ঘটেছিল তাঁদের ভাগ্যে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/grq5i327\/Mary-Celeste-AI.avif",
-        "source": "Prothom Alo",
-        "time": "2026-12-09 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/usa\/b1bfwihn9w",
-        "category": "যুক্তরাষ্ট্র"
     },
     {
         "title": "চাকরি হারিয়ে গ্রামে ফিরে ৩ ভাইয়ের ফলের বাগান",
@@ -440,20 +448,20 @@
         "category": "bangladesh"
     },
     {
+        "title": "তুই আমারে চিনস?",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/7cqtnm8j\/tui-amaew-web.jpg.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-09 01:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/fun\/j4fwduqgti",
+        "category": "রস+আলো"
+    },
+    {
         "title": "কমেন্টে দাম জিজ্ঞাসা করলেই কেন কিছু বিক্রেতা বলেন, ‘ইনবক্সে আসেন’",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2025-12-09\/ky5v8e27\/her-phone.avif",
         "source": "Prothom Alo",
         "time": "2026-12-09 01:00:00",
         "newsUrl": "https:\/\/www.kishoralo.com\/feature\/drarpyarim",
         "category": "feature"
-    },
-    {
-        "title": "প্রাণীরা কি সময় মেনে চলে, আর যদি চলে, তবে কীভাবে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/8bub570g\/prothomalo-bangla2025-08-136xgmm385samantha54371apairofcatssleepingonaporchatnight.The0c11e415-af2a-437f-bed9-e0bec569b90f.avif",
-        "source": "Prothom Alo",
-        "time": "2026-12-09 01:00:00",
-        "newsUrl": "https:\/\/www.bigganchinta.com\/biology\/310olqlw4w",
-        "category": "biology"
     },
     {
         "title": "আজ টিভিতে যা দেখবেন (৯ ডিসেম্বর ২০২৬)",
@@ -464,12 +472,12 @@
         "category": "খেলা"
     },
     {
-        "title": "তুই আমারে চিনস?",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/7cqtnm8j\/tui-amaew-web.jpg.jpeg",
+        "title": "প্রাণীরা কি সময় মেনে চলে, আর যদি চলে, তবে কীভাবে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/8bub570g\/prothomalo-bangla2025-08-136xgmm385samantha54371apairofcatssleepingonaporchatnight.The0c11e415-af2a-437f-bed9-e0bec569b90f.avif",
         "source": "Prothom Alo",
         "time": "2026-12-09 01:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/fun\/j4fwduqgti",
-        "category": "রস+আলো"
+        "newsUrl": "https:\/\/www.bigganchinta.com\/biology\/310olqlw4w",
+        "category": "biology"
     },
     {
         "title": "বিজয়ের মাসে দেশজুড়ে সংগীতোৎসব",
