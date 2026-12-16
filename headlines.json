@@ -8,14 +8,6 @@
         "category": "খেলা"
     },
     {
-        "title": "ছাত্রলীগের সঙ্গে নামের মিলে আটক, ‘ফ্যাসিস্ট নয়’ নিশ্চিত হয়ে ছেড়ে দিল পুলিশ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-16\/hf7hp8oj\/WhatsApp-Image-2026-12-16-at-4.15.41-PM.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-16 10:51:36",
-        "newsUrl": "https:\/\/www.prothomalo.com\/politics\/evl0t5p67r",
-        "category": "রাজনীতি"
-    },
-    {
         "title": "অপচেষ্টা কাটিয়ে ক্যাম্পাসগুলোতে ইতিবাচক রাজনীতি কায়েম করতে চাই: নাছির উদ্দীন",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/12\/16\/15b19b156c9daa97d3f86f5d75c53bf8-6b226c05c03c0.jpg?jadewits_media_id=328598",
         "source": "Ittefaq",
@@ -336,20 +328,20 @@
         "category": "bangladesh"
     },
     {
-        "title": "নতুন আকাশপথের দুয়ার, প্রস্তুত তৃতীয় টার্মিনাল",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-16\/zkutwbbb\/1.JPG",
-        "source": "Prothom Alo",
-        "time": "2026-12-16 09:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/mijg7nu0k3",
-        "category": "bangladesh"
-    },
-    {
         "title": "কাঁচ কি সবসময়ই স্বচ্ছ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-15\/2ljgirp1\/WhatsApp-Image-2026-12-15-at-8.41.20-PM.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-16 09:00:00",
         "newsUrl": "https:\/\/www.bigganchinta.com\/physics\/7fiogdir6v",
         "category": "physics"
+    },
+    {
+        "title": "নতুন আকাশপথের দুয়ার, প্রস্তুত তৃতীয় টার্মিনাল",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-16\/zkutwbbb\/1.JPG",
+        "source": "Prothom Alo",
+        "time": "2026-12-16 09:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/mijg7nu0k3",
+        "category": "bangladesh"
     },
     {
         "title": "ট্রাম্পের বিলাসবহুল রিসোর্টে জি-২০ সম্মেলন: বিশ্বনেতাদের পাতে কী কী?",
@@ -568,6 +560,14 @@
         "category": "ক্রিকেট"
     },
     {
+        "title": "‘স্বাধীন ভূখণ্ড আল্লাহর নেয়ামত’: বিজয় দিবসে মুমিনের অনুভব",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-16\/59fnshre\/pexels-aymanshuvro-34052038.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-16 07:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/religion\/islam\/57rutqg5qe",
+        "category": "ইসলাম"
+    },
+    {
         "title": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-16\/knm20spl\/WhatsApp-Image-2026-12-16-at-7.06.48-AM.jpeg.avif",
         "source": "Prothom Alo",
@@ -582,14 +582,6 @@
         "time": "2026-12-16 07:00:00",
         "newsUrl": "https:\/\/www.kishoralo.com\/other\/88n9uvevpb",
         "category": "other"
-    },
-    {
-        "title": "‘স্বাধীন ভূখণ্ড আল্লাহর নেয়ামত’: বিজয় দিবসে মুমিনের অনুভব",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-16\/59fnshre\/pexels-aymanshuvro-34052038.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-16 07:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/religion\/islam\/57rutqg5qe",
-        "category": "ইসলাম"
     },
     {
         "title": "মুক্তিযুদ্ধকে ভারতের হাতে তুলে দিয়েছিল আওয়ামী লীগ: নাহিদ ইসলাম",
