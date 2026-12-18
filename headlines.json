@@ -464,36 +464,12 @@
         "category": "ভারত"
     },
     {
-        "title": "মোহাম্মদপুরে ছিনতাই-চাঁদাবাজি, ‘কিশোর গ্যাংয়ের’ দুই সদস্য গ্রেপ্তার",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-18\/8pm57m30\/Mahamadpur-Gang.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-18 09:09:02",
-        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/crime\/501j0gjm9s",
-        "category": "অপরাধ"
-    },
-    {
-        "title": "এআই যেভাবে শোষণের নতুন হাতিয়ার হয়ে উঠছে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-18\/kkcd516a\/AI.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-18 09:05:42",
-        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/ich8g0cdvc",
-        "category": "কলাম"
-    },
-    {
         "title": "হাদিকে ধারণ করার অর্থ তাঁর নামে সহিংসতা বা ভাঙচুর করা নয়",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-18\/hwuq30ja\/ncp.jpeg",
         "source": "Prothom Alo",
         "time": "2026-12-18 08:24:38",
         "newsUrl": "https:\/\/www.prothomalo.com\/politics\/x5sv20uyq6",
         "category": "রাজনীতি"
-    },
-    {
-        "title": "বিদেশে পুরোনো পোশাকের বাজার বড় হচ্ছে, বাংলাদেশের জন্য বার্তা কী",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-09-04\/ntetv67l\/00-1.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-18 08:15:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/business\/analysis\/e6n8e8kzfh",
-        "category": "বিশ্লেষণ"
     },
     {
         "title": "মায়ের অপমান, গাজায় গণহত্যা আর প্রধানমন্ত্রীর সঙ্গে উত্তপ্ত বাক্যবিনিময়: খাজার অন্য এক লড়াই",
@@ -504,20 +480,20 @@
         "category": "ক্রিকেট"
     },
     {
-        "title": "মেয়েদের জন্য এত নিরাপদ কোনো দেশ আর পাইনি: সারিকা সাবাহ্",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-17\/o7a9licj\/sarikasaabah175735345537172726682292952511283542126.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-18 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/ott\/wg9xl7eks9",
-        "category": "ওটিটি"
-    },
-    {
         "title": "দেশ নিয়ে একসময় আশাবাদী ছিলাম… এখন অনেক কথা শুনে চোখে পানি আসে ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-15\/i0a6n0gg\/Taufiqur-Rahman.jpeg",
         "source": "Prothom Alo",
         "time": "2026-12-18 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/67642rnoda",
         "category": "বাংলাদেশ"
+    },
+    {
+        "title": "মেয়েদের জন্য এত নিরাপদ কোনো দেশ আর পাইনি: সারিকা সাবাহ্",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-17\/o7a9licj\/sarikasaabah175735345537172726682292952511283542126.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-18 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/ott\/wg9xl7eks9",
+        "category": "ওটিটি"
     },
     {
         "title": "ভারতের কাছে ৫৫ রানে হেরে এশিয়া কাপ থেকে বিদায় বাংলাদেশের",
