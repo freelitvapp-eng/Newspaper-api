@@ -72,14 +72,6 @@
         "category": "ভারত"
     },
     {
-        "title": "বিশ্বের প্রথম বেগুনি স্বর্ণমুদ্রা হাতে পেলেন সৌদি যুবরাজ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-18\/jaj5lng1\/crown-prince.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-18 08:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/middle-east\/s6ubpq1dg7",
-        "category": "মধ্যপ্রাচ্য"
-    },
-    {
         "title": "তাঁর সিনেমা আয় করেছে ১ লাখ ৩৪ হাজার কোটি টাকা",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-18\/7djugyx5\/8231.jpg",
         "source": "Prothom Alo",
@@ -94,6 +86,14 @@
         "time": "2026-12-18 08:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/recipe\/o83lq2p3rb",
         "category": "রসনা"
+    },
+    {
+        "title": "বিশ্বের প্রথম বেগুনি স্বর্ণমুদ্রা হাতে পেলেন সৌদি যুবরাজ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-18\/jaj5lng1\/crown-prince.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-18 08:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/middle-east\/s6ubpq1dg7",
+        "category": "মধ্যপ্রাচ্য"
     },
     {
         "title": "সাংবাদিককে হত্যার হুমকি, বিএনপির ৬ নেতার বিরুদ্ধে থানায় অভিযোগ",
@@ -304,20 +304,20 @@
         "category": "বলিউড"
     },
     {
-        "title": "গুয়া শা বা ড্রাই ব্রাশ—মুখের গড়ন বদলাতে কতটুকু কাজে দেয়",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-16\/cz427b6l\/040A6815.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-18 06:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/beauty\/gau96tbn8p",
-        "category": "রূপচর্চা"
-    },
-    {
         "title": "রিলেটিভিটি : বিজ্ঞানের বিশ্বায়নের ইতিহাস",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-17\/kip8gpqs\/5.png",
         "source": "Prothom Alo",
         "time": "2026-12-18 06:00:00",
         "newsUrl": "https:\/\/www.bigganchinta.com\/books\/lt88ffis03",
         "category": "books"
+    },
+    {
+        "title": "গুয়া শা বা ড্রাই ব্রাশ—মুখের গড়ন বদলাতে কতটুকু কাজে দেয়",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-16\/cz427b6l\/040A6815.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-18 06:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/beauty\/gau96tbn8p",
+        "category": "রূপচর্চা"
     },
     {
         "title": "ছেলেটি বেঁচে উঠেছিল",
@@ -400,14 +400,6 @@
         "category": "জেলা"
     },
     {
-        "title": "মহাকাশ থেকে পৃথিবীকে দেখতে কেমন লাগে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-17\/527onqar\/Earth.Nasa.png",
-        "source": "Prothom Alo",
-        "time": "2026-12-18 05:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/technology\/science\/jguf4ct4ma",
-        "category": "বিজ্ঞান"
-    },
-    {
         "title": "কচিখালীর বন থেকে ডিমের চরের সৈকত, সুন্দরবন ভ্রমণের গল্প",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-17\/ghho5qil\/WEB.jpg",
         "source": "Prothom Alo",
@@ -422,6 +414,14 @@
         "time": "2026-12-18 05:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/40o6xavge2",
         "category": "bangladesh"
+    },
+    {
+        "title": "মহাকাশ থেকে পৃথিবীকে দেখতে কেমন লাগে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-17\/527onqar\/Earth.Nasa.png",
+        "source": "Prothom Alo",
+        "time": "2026-12-18 05:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/technology\/science\/jguf4ct4ma",
+        "category": "বিজ্ঞান"
     },
     {
         "title": "পাঁচ বছরের ব্যবধানে প্রবাসী আয়ে প্রবৃদ্ধি ৬৭ শতাংশ",
@@ -478,22 +478,6 @@
         "time": "2026-12-18 04:42:01",
         "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/capital\/1ugr3ds5vw",
         "category": "রাজধানী"
-    },
-    {
-        "title": "কেএনএফ পার্বত্য জেলাগুলোর একমাত্র সমস্যা নয়",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-18\/s334meao\/KNF.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-18 04:40:48",
-        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/cf1rbmc8p5",
-        "category": "কলাম"
-    },
-    {
-        "title": "বিদেশে দক্ষ কর্মী যাওয়া বেড়েছে, কমেছে কর্মসংস্থান",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-18\/bk1535hk\/AUDIO-NEWS-THUMB-UPMORNING.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-18 04:37:30",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/bhu3r1ie2b",
-        "category": "bangladesh"
     },
     {
         "title": "ঋণ নিয়ে দশম শ্রেণিতে বরই চাষ, ৩ বছরে বোরহানের বাগানে ২০০ গাছ",
