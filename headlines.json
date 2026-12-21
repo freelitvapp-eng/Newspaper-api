@@ -16,22 +16,6 @@
         "category": "জাতীয়"
     },
     {
-        "title": "সারারাত ফোন চার্জে রাখলে কী ক্ষতি হয়, সমাধানের উপায় কী",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-20\/tljzpa0i\/00-header69dcfa.webp",
-        "source": "Prothom Alo",
-        "time": "2026-12-21 01:00:00",
-        "newsUrl": "https:\/\/www.bigganchinta.com\/technology\/lpmp8msnkr",
-        "category": "technology"
-    },
-    {
-        "title": "আজ টিভিতে যা দেখবেন (২১ ডিসেম্বর ২০২৬)",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-20\/s5akiwpv\/WhatsApp-Image-2025-09-07-at-18.49.56e919fcaf.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-21 01:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/23gr8se66a",
-        "category": "খেলা"
-    },
-    {
         "title": "বাংলা তো সহজ, তা–ই না?",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-20\/prgun2wy\/BANGLA-WEB.jpg.jpeg",
         "source": "Prothom Alo",
@@ -54,6 +38,22 @@
         "time": "2026-12-21 01:00:00",
         "newsUrl": "https:\/\/www.kishoralo.com\/feature\/984x2i2wjv",
         "category": "feature"
+    },
+    {
+        "title": "আজ টিভিতে যা দেখবেন (২১ ডিসেম্বর ২০২৬)",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-20\/s5akiwpv\/WhatsApp-Image-2025-09-07-at-18.49.56e919fcaf.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-21 01:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/23gr8se66a",
+        "category": "খেলা"
+    },
+    {
+        "title": "সারারাত ফোন চার্জে রাখলে কী ক্ষতি হয়, সমাধানের উপায় কী",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-20\/tljzpa0i\/00-header69dcfa.webp",
+        "source": "Prothom Alo",
+        "time": "2026-12-21 01:00:00",
+        "newsUrl": "https:\/\/www.bigganchinta.com\/technology\/lpmp8msnkr",
+        "category": "technology"
     },
     {
         "title": "পরিযায়ী পাখির আগমন ও আমাদের নৈতিক দায়িত্ব",
