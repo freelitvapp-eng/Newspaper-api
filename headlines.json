@@ -24,36 +24,12 @@
         "category": "লুক"
     },
     {
-        "title": "বিশ্বকাপ জিতেছে স্পেন, মানুষ খুঁজেছে আর্জেন্টিনাকে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-21\/ysqhhzj4\/2026-07-19T191951Z36447228UP1EM7J1HP1ZKRTRMADP3SOCCER-WORLDCUP-ESP-ARG.JPG",
-        "source": "Prothom Alo",
-        "time": "2026-12-22 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/football\/o05zteefle",
-        "category": "ফুটবল"
-    },
-    {
-        "title": "৪৫ মিনিটের জ্যাম এখন ১০ মিনিটে! দুবাইয়ে উড়ল বৈদ্যুতিক এয়ার ট্যাক্সি",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-21\/jw1e1mmu\/web.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-22 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/mflyjkak4h",
-        "category": "International"
-    },
-    {
         "title": "পিএসসির অধীন নন–ক্যাডারে বড় নিয়োগ, পদ ৯৮৮",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2025-09-13\/29muw94o\/PSC-03.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-22 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/chakri\/employment\/b0racg75a5",
         "category": "নিয়োগ"
-    },
-    {
-        "title": "ড্রেসিংরুমে মিমিকে চুমু সিদ্ধার্থর, অভিনেত্রী বললেন, ‘ওকে, যাও’",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-21\/0euzbj22\/4e8eabb3-a088-471c-bc05-dcb86b9ec924.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-22 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/tollywood\/w8exzmvf0f",
-        "category": "টালিউড"
     },
     {
         "title": "চট্টগ্রামে বাবার স্মৃতি খুঁজতে এসে চোখ ভিজল গুগল কর্মকর্তার",
@@ -72,20 +48,44 @@
         "category": "কলাম"
     },
     {
-        "title": "বিদেশি শিক্ষার্থীদের জন্য ভিসা নীতিতে যে যে পরিবর্তন আনছে ফিনল্যান্ড ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-21\/7ptxqshv\/24.ImageStudy-Abroad-Fair.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-22 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/education\/higher-education\/1e5nbflebk",
-        "category": "উচ্চশিক্ষা"
-    },
-    {
         "title": "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, দেখতে প্রকৃতিপ্রেমীদের ভিড়",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-20\/tjx30ype\/NaogaonBird-1.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-22 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/kv9aeko8nb",
         "category": "জেলা"
+    },
+    {
+        "title": "বিশ্বকাপ জিতেছে স্পেন, মানুষ খুঁজেছে আর্জেন্টিনাকে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-21\/ysqhhzj4\/2026-07-19T191951Z36447228UP1EM7J1HP1ZKRTRMADP3SOCCER-WORLDCUP-ESP-ARG.JPG",
+        "source": "Prothom Alo",
+        "time": "2026-12-22 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/football\/o05zteefle",
+        "category": "ফুটবল"
+    },
+    {
+        "title": "৪৫ মিনিটের জ্যাম এখন ১০ মিনিটে! দুবাইয়ে উড়ল বৈদ্যুতিক এয়ার ট্যাক্সি",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-21\/jw1e1mmu\/web.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-22 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/mflyjkak4h",
+        "category": "International"
+    },
+    {
+        "title": "ড্রেসিংরুমে মিমিকে চুমু সিদ্ধার্থর, অভিনেত্রী বললেন, ‘ওকে, যাও’",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-21\/0euzbj22\/4e8eabb3-a088-471c-bc05-dcb86b9ec924.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-22 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/tollywood\/w8exzmvf0f",
+        "category": "টালিউড"
+    },
+    {
+        "title": "বিদেশি শিক্ষার্থীদের জন্য ভিসা নীতিতে যে যে পরিবর্তন আনছে ফিনল্যান্ড ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-21\/7ptxqshv\/24.ImageStudy-Abroad-Fair.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-22 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/education\/higher-education\/1e5nbflebk",
+        "category": "উচ্চশিক্ষা"
     },
     {
         "title": "আর্থিক খাতে সাইবার হামলার ঝুঁকি: ডিজিটাল সেবা সীমিত",
