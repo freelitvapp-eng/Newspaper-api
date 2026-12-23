@@ -1,11 +1,59 @@
 [
     {
+        "title": "‘আজ নতুন কম্বল গায়ে দিয়ে ঘুমাব’",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-22\/stby3ov3\/Kurigram-bs-winter-cloth4.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-23 08:00:00",
+        "newsUrl": "https:\/\/www.bondhushava.com\/activities\/n3h7b0jb8h",
+        "category": "activities"
+    },
+    {
+        "title": "শীতে পিঠাপুলি কতটুকু খাবেন",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-23\/2brcocq6\/IMG_1398_2.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-23 08:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/health\/bh3y5c9yy6",
+        "category": " সুস্থতা"
+    },
+    {
+        "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’-এ আগুন",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-23\/zf15oyef\/Untitled-4.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-23 07:55:57",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/owtwwq4vq1",
+        "category": "জেলা"
+    },
+    {
+        "title": "সানসেট গার্ল লুকে ভ্রমণকন্যা টয়া",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-23\/ohfmtcl2\/magthin3.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-23 07:55:33",
+        "newsUrl": "https:\/\/www.haal.fashion\/celeb\/style\/dqcwzfuoqf",
+        "category": "স্টাইল"
+    },
+    {
         "title": "ভারতীয় ব্যাংকের ইন্টারনেট ব্যাংকিং বিভ্রাট, ভোগান্তিতে কোটি গ্রাহক",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/12\/23\/185897b0eaaf42a092ead719124d2cd6-6b2b7dae51244.jpg?jadewits_media_id=329827",
         "source": "Ittefaq",
         "time": "2026-12-23 07:54:45",
         "newsUrl": "https:\/\/www.ittefaq.com.bd\/827839\/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A6%A8%E0%A7%87%E0%A6%9F-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9F",
         "category": "বিশ্ব সংবাদ"
+    },
+    {
+        "title": "ট্রাম্পের সঙ্গে আইজেনকটের প্রথম বৈঠক, কথা হয়েছে ইরান-গাজা নিয়ে ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-23\/ci09hxhi\/WEB.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-23 07:53:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/uuc84vydsf",
+        "category": "International"
+    },
+    {
+        "title": "ট্রাম্পের সঙ্গে আইজেনকটের প্রথম বৈঠক, কথা হয়েছে ইরান-গাজা নিয়ে ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-23\/ci09hxhi\/WEB.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-23 07:50:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/bf3wufr7fb",
+        "category": "International"
     },
     {
         "title": "একটি অপশক্তি দেশে অরাজকতা সৃষ্টির চেষ্টা করছে: রাষ্ট্রপতি",
@@ -136,20 +184,20 @@
         "category": "রাজধানী"
     },
     {
-        "title": "আফগানিস্তানে বিমান হামলা করেছে পাকিস্তান, নিহত ১২ ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-23\/3v0m7xxq\/pakistan-attack-afganistan.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-23 07:30:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/acnfykes67",
-        "category": "International"
-    },
-    {
         "title": "পরবর্তী নির্দেশ না দেওয়া পর্যন্ত জনস্বার্থে সব সাংস্কৃতিক কার্যক্রম বন্ধ!",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-22\/bmq76mrj\/mela-web.jpg.jpeg",
         "source": "Prothom Alo",
         "time": "2026-12-23 07:30:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/fun\/zx2mqrbop7",
         "category": "রস+আলো"
+    },
+    {
+        "title": "আফগানিস্তানে বিমান হামলা করেছে পাকিস্তান, নিহত ১২ ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-23\/3v0m7xxq\/pakistan-attack-afganistan.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-23 07:30:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/acnfykes67",
+        "category": "International"
     },
     {
         "title": "গোপালগঞ্জের আওয়ামী লীগ নেতাকে আ'টক করলেন নয়ন",
@@ -312,6 +360,14 @@
         "category": "ইসলাম"
     },
     {
+        "title": "পাঁচটি দুম্বা দিয়ে শুরু, এখন ৪০ লাখ টাকার দুম্বা আছে খামারে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-22\/swzad55q\/WEB.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-23 06:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/ahqxhj9kcn",
+        "category": "bangladesh"
+    },
+    {
         "title": "শীতে কেন হাঁটু ও জয়েন্টের ব্যথা বাড়ে, এক্ষেত্রে কী করবেন",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2023-10\/346569ff-6970-4b6c-98b4-0d680bebba34\/pexels_photo_11349880.webp",
         "source": "Prothom Alo",
@@ -326,14 +382,6 @@
         "time": "2026-12-23 06:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/technology\/cyberworld\/obc1bsbg99",
         "category": "সাইবারজগত"
-    },
-    {
-        "title": "পাঁচটি দুম্বা দিয়ে শুরু, এখন ৪০ লাখ টাকার দুম্বা আছে খামারে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-22\/swzad55q\/WEB.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-23 06:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/ahqxhj9kcn",
-        "category": "bangladesh"
     },
     {
         "title": "পেরুতে ভয়াবহ ভূমিধসে নদীতে তলিয়ে গেল যানবাহন, নিহত অন্তত ২৩",
@@ -534,46 +582,6 @@
         "time": "2026-12-23 04:03:18",
         "newsUrl": "https:\/\/www.prothomalo.com\/world\/usa\/33nc5xjhyz",
         "category": "যুক্তরাষ্ট্র"
-    },
-    {
-        "title": "নতুন এআই ডেটা সেন্টার তৈরি করছে স্পেসএক্স, জটিলতা কী",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-22\/nabd6pmc\/saw1026Gaff01.webp",
-        "source": "Prothom Alo",
-        "time": "2026-12-23 04:00:00",
-        "newsUrl": "https:\/\/www.kishoralo.com\/feature\/om4xqedwfu",
-        "category": "feature"
-    },
-    {
-        "title": "৪০ বছর পর এশিয়াডে পদক, শিরিনের ১৮ ও বিতর্ক",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-22\/bt4pwyja\/WhatsApp-Image-2026-12-22-at-10.28.08-PM.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-23 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/other-sports\/vwomgvhbre",
-        "category": "অন্য খেলা"
-    },
-    {
-        "title": "রং করে আবার বিক্রি পুরোনো ড্রাম",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-22\/nbdf1a75\/1.-Chittagong-Old-drums-are-cleaned-painted-and-resold23122026.JPG",
-        "source": "Prothom Alo",
-        "time": "2026-12-23 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/9jlkre943i",
-        "category": "bangladesh"
-    },
-    {
-        "title": "ভিকারুননিসায় ছেলে শিক্ষার্থী, কিন্তু কীভাবে? ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-22\/rtn5rm2i\/WEB.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-23 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/zyp8ltsb0i",
-        "category": "bangladesh"
-    },
-    {
-        "title": "টুইংক ক্যারলের বড়দিনের আনন্দ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-21\/th8o4a7u\/KBRH5122.JPG",
-        "source": "Prothom Alo",
-        "time": "2026-12-23 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/dwxjb85qic",
-        "category": "জীবনযাপন"
     },
     {
         "title": "বিবিসির চোখে ২০২৬ সালের আলোচিত ১০ অ্যালবাম",
