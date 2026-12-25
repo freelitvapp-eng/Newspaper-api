@@ -24,6 +24,14 @@
         "category": "বিশ্ব সংবাদ"
     },
     {
+        "title": "সংসদ ভবনের দক্ষিণ প্লাজায় আ স ম আবদুর রবের জানাজা শনিবার, অংশ নেবেন প্রধানমন্ত্রী",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/90wxn7jx\/PM-to-attend.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-25 09:43:35",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/mdyracyjrj",
+        "category": "বাংলাদেশ"
+    },
+    {
         "title": "আজান হলেই দোকান বন্ধ করে টানানো হয় কালো পর্দা, প্রশংসায় ভাসছেন ব্যবসায়ীরা",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/12\/25\/52941aa6a096a9d006edbda8b62a8c37-6b2e37dfa2817.jpg?jadewits_media_id=330197",
         "source": "Ittefaq",
@@ -456,36 +464,12 @@
         "category": "ভারত"
     },
     {
-        "title": "সন্তানকে বৈষম্যহীন ও ইনক্লুসিভ মানসিকতায় গড়বেন কীভাবে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-24\/ew9awfz6\/Dr.-Ahmed-Helal-2.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-25 05:40:00",
-        "newsUrl": "https:\/\/trust.prothomalo.com\/activities\/drug-abuse\/y5md1qna8z",
-        "category": "মাদকবিরোধী আন্দোলন"
-    },
-    {
         "title": "বনানী থেকে মাদ্রাসাছাত্রীকে তুলে নিয়ে ধর্ষণের অভিযোগে এক ব্যক্তি গ্রেপ্তার",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/fzf3el7r\/Untitled-4.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-25 05:32:51",
         "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/crime\/qi7aqkypbu",
         "category": "অপরাধ"
-    },
-    {
-        "title": "২০০০ ম্যাচ খেলল ভারত, শীর্ষে কে, বাংলাদেশ কোথায়",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/mr6c7ezy\/427173.webp",
-        "source": "Prothom Alo",
-        "time": "2026-12-25 05:21:07",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/git0fo6av9",
-        "category": "ক্রিকেট"
-    },
-    {
-        "title": "গঙ্গা চুক্তি: পুরনো বিরোধ, নতুন চিন্তা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/4clzk578\/ed6f9250-ea55-4bf8-a8a5-0edee0b7df25.jfif",
-        "source": "Prothom Alo",
-        "time": "2026-12-25 04:15:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/onnoalo\/treatise\/p8vqo0opxp",
-        "category": "treatise"
     },
     {
         "title": "সংরক্ষণ করা হচ্ছে ৫ দেশি গরুর জাত, দুধ দেবে দ্বিগুণ, মাংস বাড়বে ১ মণ",
@@ -536,6 +520,22 @@
         "category": "বাংলাদেশ"
     },
     {
+        "title": "ক্রিকেটারদের এজেন্ট কারা হন, তাঁরা আসলে কতটা ক্ষমতাবান",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-18\/7v601328\/327964.webp",
+        "source": "Prothom Alo",
+        "time": "2026-12-19 01:30:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/oh0te8t1k7",
+        "category": "ক্রিকেট"
+    },
+    {
+        "title": "১৬ বছরেই ব্যালন ডি’অর জয়ের স্বপ্ন, এবার রিয়ালে যাচ্ছেন ‘কিড মেসি’",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-08\/agn3fnfw\/HXWOibxWUAEX-NO.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-09 03:15:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/football\/99njm6vd2z",
+        "category": "ফুটবল"
+    },
+    {
         "title": "সেই রিচার্লিসন এখন ত্রাবজোনস্পোরের",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/wfrrx5mo\/75abaf0039241d5443ca1206d3c235053c3345f2b0609d3c67796dfc3ce44ffb.webp",
         "source": "Prothom Alo",
@@ -550,14 +550,6 @@
         "time": "2026-02-19 13:00:00",
         "newsUrl": "https:\/\/www.bigganchinta.com\/others\/73lfk7x1yg",
         "category": "others"
-    },
-    {
-        "title": "‘হোম অ্যালোন’ থেকে ‘আ ক্রিসমাস ক্যারোল’— বড়দিনের সেরা ৫ সিনেমা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2025-12-25\/m4o3b0ae\/Screenshot-2025-12-25-193216.jpg",
-        "source": "Prothom Alo",
-        "time": "2025-12-25 13:45:36",
-        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/hollywood\/qcwy2t3kdo",
-        "category": "হলিউড"
     },
     {
         "title": "ক্যালেন্ডারের গোলমাল: নিউটনের জন্মদিন ২৫ ডিসেম্বর নাকি ৪ জানুয়ারি",
