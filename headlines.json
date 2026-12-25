@@ -16,6 +16,14 @@
         "category": "সারাদেশ"
     },
     {
+        "title": "‘নাগরিক সংহতি পরিষদ’ নামের নতুন প্ল্যাটফর্মের আত্মপ্রকাশ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/ck5lx5fv\/CSC.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-25 17:17:30",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/nerd5nnlef",
+        "category": "বাংলাদেশ"
+    },
+    {
         "title": "বোমা বানানোর সময় বিস্ফোরণে আহত নিষিদ্ধ ছাত্রলীগের কর্মী নিহত",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/p89yfchn\/madaripurdh06992026122516bdafd5-5f88-4015-a8b4-aac3d92196f9.jpg",
         "source": "Prothom Alo",
@@ -256,20 +264,20 @@
         "category": "International"
     },
     {
-        "title": "পশ্চিম তীরে অবৈধ বসতি স্থাপনকারীদের হাতে অস্ত্রের জোগান দিচ্ছে কারা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-18\/y40nho5s\/Israeli-settlers.avif",
-        "source": "Prothom Alo",
-        "time": "2026-12-25 15:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/middle-east\/zm9gebuza0",
-        "category": "মধ্যপ্রাচ্য"
-    },
-    {
         "title": "বড়দিন মানেই কি শুধু কেক আর আস্ত চিকেন রোস্ট? দেখুন ১৫ দেশের বিচিত্র ক্রিসমাস ডিশ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/tgfmh7m2\/food3425234.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-25 15:00:00",
         "newsUrl": "https:\/\/www.haal.fashion\/food\/7ngjrwp1sk",
         "category": "খাওয়াদাওয়া"
+    },
+    {
+        "title": "পশ্চিম তীরে অবৈধ বসতি স্থাপনকারীদের হাতে অস্ত্রের জোগান দিচ্ছে কারা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-18\/y40nho5s\/Israeli-settlers.avif",
+        "source": "Prothom Alo",
+        "time": "2026-12-25 15:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/middle-east\/zm9gebuza0",
+        "category": "মধ্যপ্রাচ্য"
     },
     {
         "title": "ফিক্সিং–বিতর্কের লিগে জমে উঠেছে শীর্ষস্থান দখলের লড়াই",
@@ -352,14 +360,6 @@
         "category": "জেলা"
     },
     {
-        "title": "পরকীয়ার অভিযোগ, আরও যেসব কারণে দুই বছরেই ঘর ভাঙছে নায়িকার",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/e03yqipb\/divyaagarwalofficial17980389484058566219817650734424785302.png",
-        "source": "Prothom Alo",
-        "time": "2026-12-25 14:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/bollywood\/s7qikumd9h",
-        "category": "বলিউড"
-    },
-    {
         "title": "মাহিয়া মাহি দ্বিতীয় দফায় রিমান্ডে, কাঠগড়ায় দাঁড়িয়ে কাঁদলেন চিত্রনায়িকা",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/lrk76lpt\/WB.jpg",
         "source": "Prothom Alo",
@@ -374,6 +374,14 @@
         "time": "2026-12-25 14:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/health\/y0drugh609",
         "category": " সুস্থতা"
+    },
+    {
+        "title": "পরকীয়ার অভিযোগ, আরও যেসব কারণে দুই বছরেই ঘর ভাঙছে নায়িকার",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/e03yqipb\/divyaagarwalofficial17980389484058566219817650734424785302.png",
+        "source": "Prothom Alo",
+        "time": "2026-12-25 14:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/bollywood\/s7qikumd9h",
+        "category": "বলিউড"
     },
     {
         "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের বহিষ্কৃত নেতা বিএনপিতে, ২৪ ঘণ্টা ধরে মহাসড়ক অবরোধ",
@@ -430,30 +438,6 @@
         "time": "2026-12-25 13:30:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/8829kvdqx6",
         "category": "bangladesh"
-    },
-    {
-        "title": "চাকরি ছেড়ে হাসির পেছনে তিন বন্ধু—‘ফয়েল আর্মস অ্যান্ড হগের’ গল্প",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-24\/0kghpgtr\/Hog.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-25 13:20:00",
-        "newsUrl": "https:\/\/www.bondhushava.com\/feature\/su0n806zlk",
-        "category": "feature"
-    },
-    {
-        "title": "ফ্যাসিবাদী অপশক্তিকে আর রাজনীতি করার সুযোগ দেওয়া হবে না বলেছেন স্বরাষ্ট্রমন্ত্রী",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/80mbckon\/BS26.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-25 13:18:13",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/tsvx004twa",
-        "category": "bangladesh"
-    },
-    {
-        "title": "১০ বছর ধরে পুলিশ পরিচয়ে ‘নারীদের শ্লীলতাহানি’, ছিনতাইয়ের টাকায় কিনেছেন জমি-গাড়ি",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-25\/ayracdm6\/rape-accused.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-25 13:17:34",
-        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/crime\/reknj5mvkm",
-        "category": "অপরাধ"
     },
     {
         "title": "শেখ সেলিম, সেলিম মাহমুদ, পরশ বিমানের টিকিট কেটেও এলেন না",
