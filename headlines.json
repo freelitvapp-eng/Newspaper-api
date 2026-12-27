@@ -1,5 +1,13 @@
 [
     {
+        "title": "নাইজেরিয়ায় দ্বিতীয় দিনের মতো পদদলিত হয়ে ২০ জনের মৃত্যু",
+        "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/12\/27\/cae0816bae99e0cbd3965af15ac6e66f-6b307dea04058.jpg?jadewits_media_id=330437",
+        "source": "Ittefaq",
+        "time": "2026-12-27 02:56:43",
+        "newsUrl": "https:\/\/www.ittefaq.com.bd\/828426\/%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A4%E0%A7%8B-%E0%A6%AA%E0%A6%A6%E0%A6%A6%E0%A6%B2%E0%A6%BF%E0%A6%A4-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A7%A8%E0%A7%A6-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0",
+        "category": "বিশ্ব সংবাদ"
+    },
+    {
         "title": "নারীদের হাটে যেতে নিষেধ করা সেই বিএনপি নেতাকে শোকজ",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/12\/27\/6c81b910efede299765952c21f35a1a9-6b307d8e9ac33.jpg?jadewits_media_id=330436",
         "source": "Ittefaq",
@@ -88,22 +96,6 @@
         "category": "উচ্চশিক্ষা"
     },
     {
-        "title": "গাড়িতে দাঁড়িয়ে হাত নাড়ছিলেন বেনজির, গুলির পর মুহূর্তেই আত্মঘাতী বিস্ফোরণ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/ncb7p2nd\/1.-Benazir-Bhutto.avif",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/pakistan\/oo4caxxf35",
-        "category": "পাকিস্তান"
-    },
-    {
-        "title": "ভিনগ্রহ থেকে প্রথম বেতারসংকেত শনাক্ত করলেন বিজ্ঞানীরা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/sa7xd5xe\/alien.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/technology\/science\/g0q4n8dlxr",
-        "category": "বিজ্ঞান"
-    },
-    {
         "title": "শীতলক্ষ্যার পাড়ে সেই সাদা শিয়ালের রহস্য",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/ia73yeuj\/albino-golden-jackal-almas-zaman-1.jpeg",
         "source": "Prothom Alo",
@@ -150,6 +142,22 @@
         "time": "2026-12-27 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/business\/market\/wle6itzde8",
         "category": "শেয়ারবাজার"
+    },
+    {
+        "title": "গাড়িতে দাঁড়িয়ে হাত নাড়ছিলেন বেনজির, গুলির পর মুহূর্তেই আত্মঘাতী বিস্ফোরণ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/ncb7p2nd\/1.-Benazir-Bhutto.avif",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/pakistan\/oo4caxxf35",
+        "category": "পাকিস্তান"
+    },
+    {
+        "title": "ভিনগ্রহ থেকে প্রথম বেতারসংকেত শনাক্ত করলেন বিজ্ঞানীরা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/sa7xd5xe\/alien.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/technology\/science\/g0q4n8dlxr",
+        "category": "বিজ্ঞান"
     },
     {
         "title": "ভিকটিমের ক্ষতি ও সামাজিক প্রভাব বিবেচনায় নির্ধারণ করতে হবে দণ্ড",
@@ -238,14 +246,6 @@
         "time": "2026-12-26 23:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/h26l88ftq9",
         "category": "বাংলাদেশ"
-    },
-    {
-        "title": "রোগ নির্ণয়ের ভারী মেশিন ঘনঘন অচল, মেরামত নিয়ে দীর্ঘসূত্রতা",
-        "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/12\/27\/b4397804d0322b68e342ca799ff9a15d-6b300cf620dbb.jpg?jadewits_media_id=330423",
-        "source": "Ittefaq",
-        "time": "2026-12-26 23:00:00",
-        "newsUrl": "https:\/\/www.ittefaq.com.bd\/828411\/%E0%A6%B0%E0%A7%8B%E0%A6%97-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AE%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%A8-%E0%A6%98%E0%A6%A8%E0%A6%98%E0%A6%A8%C2%A0%E0%A6%85%E0%A6%9A%E0%A6%B2-%E0%A6%AE%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87",
-        "category": "স্বাস্থ্য"
     },
     {
         "title": "বিভিন্ন জেলা থেকে নেতা–কর্মীরা জড়ো হচ্ছেন গোপালগঞ্জে, হামলায় অংশ নিচ্ছেন আশপাশের জেলাগুলোয়ও",
