@@ -1,11 +1,27 @@
 [
     {
+        "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-09\/xuphl5xb\/শেখ-হাসিনা-13.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 04:13:25",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/eqlbglmxti",
+        "category": "বাংলাদেশ"
+    },
+    {
         "title": "আজ কলকাতায় আসছেন শেখ হাসিনা, সীমান্তের দিকে রওনা হবেন সোমবার",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/12\/27\/5ee02b4f12ae48f3a7a47565f4a64934-6b308e94099d5.jpg?jadewits_media_id=330452",
         "source": "Ittefaq",
         "time": "2026-12-27 04:09:31",
         "newsUrl": "https:\/\/www.ittefaq.com.bd\/828440\/%E0%A6%86%E0%A6%9C-%E0%A6%95%E0%A6%B2%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86%E0%A6%B8%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%B0%E0%A6%93%E0%A6%A8%E0%A6%BE",
         "category": "বিশ্ব সংবাদ"
+    },
+    {
+        "title": "‘অসম্মানজনকভাবে’ সরানো হলো বাংলা একাডেমি–জাদুঘর–গ্রন্থকেন্দ্র–নজরুল ইনস্টিটিউটের প্রধানকে, প্রতিক্রিয়া",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2024-06\/d6da106c-3f9e-49f7-8309-70ed8857adce\/Ministry_of_Cultural_Affairs.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 04:09:12",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/1mokb5yfxx",
+        "category": "বাংলাদেশ"
     },
     {
         "title": "বিভিন্ন জেলা থেকে নেতা–কর্মীরা জড়ো হচ্ছেন গোপালগঞ্জে",
@@ -40,22 +56,6 @@
         "category": "অর্থনীতি"
     },
     {
-        "title": "ছোট মাছ বাঁচাতে পদ্মার পাড়ে বারিকের পাঠশালা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/njn9yosk\/WEB.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/daja7fsjur",
-        "category": "bangladesh"
-    },
-    {
-        "title": "ছোট মাছ বাঁচাতে পদ্মার পাড়ে বারিকের পাঠশালা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/q92q3rkx\/WEB.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/mxyuf6xtu7",
-        "category": "bangladesh"
-    },
-    {
         "title": "প্রিন্স উইলিয়ামের হৃদয়জুড়ে অ্যাস্টন ভিলা, এমেরিকে তিনিও ডাকেন ‘বস’",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/xqvkurry\/2026-12-16T083301Z1254451619RC29DLAWSYO5RTRMADP3SOCCER-ENGLAND.JPG",
         "source": "Prothom Alo",
@@ -80,6 +80,14 @@
         "category": "bangladesh"
     },
     {
+        "title": "চীনের বনে বিরল পূর্ণবয়স্ক সাদা পান্ডার দেখা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/rc2f5rx1\/Capture.PNG",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/73zf17ifo9",
+        "category": "বিশ্ব"
+    },
+    {
         "title": "২০২৭ সালে কর্মক্ষেত্রে এগিয়ে থাকতে যে ৯ দক্ষতা কাজে আসবে",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2024-07\/ff72db29-56cb-41aa-8e02-f3de0e5913e0\/prothomalo_bangla_2024_02_10f6c09b_1d1c_404b_bd41_fc4b6dd90889_KBRH8257.webp",
         "source": "Prothom Alo",
@@ -88,12 +96,20 @@
         "category": "জীবনযাপন"
     },
     {
-        "title": "চীনের বনে বিরল পূর্ণবয়স্ক সাদা পান্ডার দেখা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/rc2f5rx1\/Capture.PNG",
+        "title": "ছোট মাছ বাঁচাতে পদ্মার পাড়ে বারিকের পাঠশালা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/q92q3rkx\/WEB.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-27 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/73zf17ifo9",
-        "category": "বিশ্ব"
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/mxyuf6xtu7",
+        "category": "bangladesh"
+    },
+    {
+        "title": "ছোট মাছ বাঁচাতে পদ্মার পাড়ে বারিকের পাঠশালা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/njn9yosk\/WEB.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/daja7fsjur",
+        "category": "bangladesh"
     },
     {
         "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপির পাল্টাপাল্টি ধাওয়া, প্যান্ডেল ভাঙচুর-ককটেল বিস্ফোরণ",
@@ -192,6 +208,22 @@
         "category": "ফুটবল"
     },
     {
+        "title": "ইতালির শহরে মৌমাছির অধিকার রক্ষায় ভোট ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/qihhbum4\/Capture.PNG",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 03:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/europe\/md4h2mpd9m",
+        "category": "ইউরোপ"
+    },
+    {
+        "title": "ক্ষমতা বদলালে অ্যাপ বদলায়, থেকে যায় জনভোগান্তি",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/urb4qf6v\/ANM.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 03:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/dxixkery0p",
+        "category": "bangladesh"
+    },
+    {
         "title": "অমীমাংসিত",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/q9ir48j1\/Poem-iftekhar-robin.jpg",
         "source": "Prothom Alo",
@@ -206,22 +238,6 @@
         "time": "2026-12-27 03:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/8w5evhj68q",
         "category": "ক্রিকেট"
-    },
-    {
-        "title": "ক্ষমতা বদলালে অ্যাপ বদলায়, থেকে যায় জনভোগান্তি",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/urb4qf6v\/ANM.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 03:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/dxixkery0p",
-        "category": "bangladesh"
-    },
-    {
-        "title": "ইতালির শহরে মৌমাছির অধিকার রক্ষায় ভোট ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/qihhbum4\/Capture.PNG",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 03:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/europe\/md4h2mpd9m",
-        "category": "ইউরোপ"
     },
     {
         "title": "ফিরেছে প্রাণ, সেন্ট মার্টিনের ‘ছেঁড়াদ্বীপ’ যেন বিশাল অ্যাকুয়ারিয়াম",
@@ -288,6 +304,38 @@
         "category": "bangladesh"
     },
     {
+        "title": "২০২৭ সালে কত বিদেশি শিক্ষার্থী নেবে, জানাল অস্ট্রেলিয়া",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/awsayl4f\/19.Article04ImageStudy-Abroad-Fair-Copy.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/education\/higher-education\/av64emz6ys",
+        "category": "উচ্চশিক্ষা"
+    },
+    {
+        "title": "গাড়িতে দাঁড়িয়ে হাত নাড়ছিলেন বেনজির, গুলির পর মুহূর্তেই আত্মঘাতী বিস্ফোরণ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/ncb7p2nd\/1.-Benazir-Bhutto.avif",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/pakistan\/oo4caxxf35",
+        "category": "পাকিস্তান"
+    },
+    {
+        "title": "ভিনগ্রহ থেকে প্রথম বেতারসংকেত শনাক্ত করলেন বিজ্ঞানীরা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/sa7xd5xe\/alien.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/technology\/science\/g0q4n8dlxr",
+        "category": "বিজ্ঞান"
+    },
+    {
+        "title": "শীতলক্ষ্যার পাড়ে সেই সাদা শিয়ালের রহস্য",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/ia73yeuj\/albino-golden-jackal-almas-zaman-1.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-27 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/6n22q035xv",
+        "category": "জীবনযাপন"
+    },
+    {
         "title": "হরমুজ খুলবে কীভাবে?",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/1gvx1oo2\/2026-12-02T070925Z1416132405RC2HZOAGNC8RRTRMADP3IRAN-CRISIS-OMAN-HORMUZ.JPG.webp",
         "source": "Prothom Alo",
@@ -328,38 +376,6 @@
         "category": "শেয়ারবাজার"
     },
     {
-        "title": "২০২৭ সালে কত বিদেশি শিক্ষার্থী নেবে, জানাল অস্ট্রেলিয়া",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-07\/awsayl4f\/19.Article04ImageStudy-Abroad-Fair-Copy.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/education\/higher-education\/av64emz6ys",
-        "category": "উচ্চশিক্ষা"
-    },
-    {
-        "title": "গাড়িতে দাঁড়িয়ে হাত নাড়ছিলেন বেনজির, গুলির পর মুহূর্তেই আত্মঘাতী বিস্ফোরণ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/ncb7p2nd\/1.-Benazir-Bhutto.avif",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/pakistan\/oo4caxxf35",
-        "category": "পাকিস্তান"
-    },
-    {
-        "title": "ভিনগ্রহ থেকে প্রথম বেতারসংকেত শনাক্ত করলেন বিজ্ঞানীরা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/sa7xd5xe\/alien.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/technology\/science\/g0q4n8dlxr",
-        "category": "বিজ্ঞান"
-    },
-    {
-        "title": "শীতলক্ষ্যার পাড়ে সেই সাদা শিয়ালের রহস্য",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/ia73yeuj\/albino-golden-jackal-almas-zaman-1.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-27 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/6n22q035xv",
-        "category": "জীবনযাপন"
-    },
-    {
         "title": "হাসপাতালে মৃত্যুর পর মানুষ কী তার মর্যাদার অধিকার হারায়",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-20\/l3yy4l6e\/watermarkedimg2653096342078812636.jpg",
         "source": "Prothom Alo",
@@ -376,12 +392,12 @@
         "category": "খেলা"
     },
     {
-        "title": "মামাতো বোনের প্রেম, দাদির কাণ্ড, আলোচনায় জোভান–তটিনীর ‘মামাতো বউ’",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/111bspjl\/d2c24a2b-84e0-42b7-9475-4425195c08d4.jpg",
+        "title": "সিনথেটিক ওষুধের যাত্রা কীভাবে শুরু হলো",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/41ljozco\/WhatsApp-Image-2026-12-26-at-8.18.30-PM.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-27 01:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/tv\/3hwdyldv2q",
-        "category": "টেলিভিশন"
+        "newsUrl": "https:\/\/www.bigganchinta.com\/chemistry\/ljkjch0uck",
+        "category": "রসায়ন"
     },
     {
         "title": "খেজুরের রস কেন এত প্রিয়",
@@ -392,12 +408,12 @@
         "category": "feature"
     },
     {
-        "title": "সিনথেটিক ওষুধের যাত্রা কীভাবে শুরু হলো",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/41ljozco\/WhatsApp-Image-2026-12-26-at-8.18.30-PM.jpg",
+        "title": "মামাতো বোনের প্রেম, দাদির কাণ্ড, আলোচনায় জোভান–তটিনীর ‘মামাতো বউ’",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/111bspjl\/d2c24a2b-84e0-42b7-9475-4425195c08d4.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-27 01:00:00",
-        "newsUrl": "https:\/\/www.bigganchinta.com\/chemistry\/ljkjch0uck",
-        "category": "রসায়ন"
+        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/tv\/3hwdyldv2q",
+        "category": "টেলিভিশন"
     },
     {
         "title": "‘দোষের বেলায় কও, চাঁদেরও কলঙ্ক আছে। নিজের কলঙ্ক ঢাকতে ফিল্টার মারো’ — কোল্ড  সুপারমুন",
@@ -424,11 +440,27 @@
         "category": "বলিউড"
     },
     {
+        "title": "তিন বিঘা করিডর দিয়ে যাতায়াতে এনআইডি দেখাতে হবে বিজিবিকে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-26\/gur09mns\/lalmonirhatdh057820261226img-20261226-wa0127.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-26 17:08:06",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/vwmpxszfly",
+        "category": "জেলা"
+    },
+    {
         "title": "রবীন্দ্রর ঘূর্ণিতে অস্ট্রেলিয়ার ধস, মান বাঁচল কামিন্সের ব্যাটে",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-27\/mptpl5e6\/427257.webp",
         "source": "Prothom Alo",
         "time": "2026-11-22 06:10:11",
         "newsUrl": "https:\/\/www.prothomalo.com\/sports\/gs2zxjmn4b",
         "category": "খেলা"
+    },
+    {
+        "title": "জ্বলে উঠে কোথায় হারালেন এই স্টারকিড? দেখুন তাঁর ১০টি আকর্ষণীয় লুক",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-27\/fz7uip9t\/pashmina4t234.jpg",
+        "source": "Prothom Alo",
+        "time": "2024-06-22 05:52:13",
+        "newsUrl": "https:\/\/www.haal.fashion\/celeb\/look\/z94zswkq0l",
+        "category": "লুক"
     }
 ]
