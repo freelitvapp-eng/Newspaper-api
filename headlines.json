@@ -248,20 +248,20 @@
         "category": "অর্থনীতি"
     },
     {
-        "title": "‘হয় তুমি, নয়তো কেউ না’: মরিনিওর এক মেসেজেই রিয়ালের দরজায় লাগল নতুন ছিটকিনি",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-27\/syy5drxf\/433-40272732014985758182536259775-20261110170117.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-29 05:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/football\/brlewehjqe",
-        "category": "ফুটবল"
-    },
-    {
         "title": "চারুকলায় জয়নুল উৎসব: লোকজ শিল্পের রঙে ফিরল গ্রামীণ মেলার আমেজ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-28\/pue3dry4\/hero.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-29 05:00:00",
         "newsUrl": "https:\/\/www.haal.fashion\/arrangement\/event\/0ejp7cxi6z",
         "category": "ইভেন্ট"
+    },
+    {
+        "title": "‘হয় তুমি, নয়তো কেউ না’: মরিনিওর এক মেসেজেই রিয়ালের দরজায় লাগল নতুন ছিটকিনি",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-27\/syy5drxf\/433-40272732014985758182536259775-20261110170117.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-29 05:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/football\/brlewehjqe",
+        "category": "ফুটবল"
     },
     {
         "title": "২০২৭ সালে বিশ্ব অর্থনীতিতে কি ধস নামবে, কেন এমন আশঙ্কা করা হচ্ছে",
@@ -368,14 +368,6 @@
         "category": "ভারত"
     },
     {
-        "title": "জীবনের শেষ অবলম্বন হারিয়েও কেন বিচার পান না প্রতিবন্ধী ব্যক্তিরা?",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-28\/aflzzu6w\/WEB.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-29 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/7juveu79gn",
-        "category": "bangladesh"
-    },
-    {
         "title": "বাড়ি কিনেছেন সারা আলী খান, ঘুরে দেখুন অন্দর",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-28\/i56ime4m\/WhatsApp_Image_2026_12_28_at_4_39_42_PM.jpeg",
         "source": "Prothom Alo",
@@ -390,6 +382,14 @@
         "time": "2026-12-29 04:00:00",
         "newsUrl": "https:\/\/www.kishoralo.com\/feature\/m15unyq4zh",
         "category": "feature"
+    },
+    {
+        "title": "জীবনের শেষ অবলম্বন হারিয়েও কেন বিচার পান না প্রতিবন্ধী ব্যক্তিরা?",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-28\/aflzzu6w\/WEB.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-29 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/7juveu79gn",
+        "category": "bangladesh"
     },
     {
         "title": "পাখির রাজ্য রাঙামাটি",
@@ -502,14 +502,6 @@
         "time": "2026-12-29 03:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/2vx2we2yl9",
         "category": "জেলা"
-    },
-    {
-        "title": "বাজার সম্প্রসারণ ও কর্মীর সুরক্ষায় নজর দিন",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2020-10\/1d63e6da-a8a2-4b30-a01c-0443c6229cd7\/editorial_3.png",
-        "source": "Prothom Alo",
-        "time": "2026-12-29 02:44:32",
-        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/editorial\/okos65q2rl",
-        "category": "সম্পাদকীয়"
     },
     {
         "title": "৮ লাখ টাকা বিনিয়োগে ৩ বছরে ২ লাখ টাকা মুনাফা, ব্র্যাক ব্যাংকের বন্ডে এত আগ্রহ কেন",
