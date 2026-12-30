@@ -1,5 +1,13 @@
 [
     {
+        "title": "আজকের বিনিময় হার",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-30\/s75ft53f\/cUrrency.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-30 07:41:58",
+        "newsUrl": "https:\/\/www.prothomalo.com\/business\/bank\/9139kz9sy7",
+        "category": "ব্যাংক"
+    },
+    {
         "title": "দেশব্যাপী পালিত হচ্ছে দেশনেত্রী বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2026\/12\/30\/43c7b6f61dd4350b0244d32eb09dd51e-6b34b30ee28a0.jpg?jadewits_media_id=330966",
         "source": "Ittefaq",
@@ -448,22 +456,6 @@
         "category": "জেলা"
     },
     {
-        "title": "রাস্তা নির্মাণের জন্য মসজিদ ভাঙা কি বৈধ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-30\/fi6ftxt5\/2592CAB2-B47B-4D73-BAB3-8FDB32FB0AEC.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-30 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/religion\/islam\/l6wkp23s7j",
-        "category": "ইসলাম"
-    },
-    {
-        "title": "বৃহস্পতিবার এলেই জমে ওঠে ডুমুরিয়ার গরুর হাট",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-29\/swedebfn\/cow-hut.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-30 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/sruw8hrhmy",
-        "category": "bangladesh"
-    },
-    {
         "title": "২০২৬ সালের আলোচিত ত্বকের ধারা",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-28\/vm7zneuj\/040A7043.jpg",
         "source": "Prothom Alo",
@@ -480,14 +472,6 @@
         "category": "bangladesh"
     },
     {
-        "title": "৮৮ বছর ধরে মিষ্টির ব্যবসায় তিন প্রজন্ম",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-29\/a62hyl0x\/tangail%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-30 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/hliky4qabo",
-        "category": "জেলা"
-    },
-    {
         "title": "২০২৭ সালে কৃত্রিম বুদ্ধিমত্তা কোন দিকে যাবে",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-28\/4ubmjgrd\/file-20261215-94-ns2fhb.png",
         "source": "Prothom Alo",
@@ -502,6 +486,30 @@
         "time": "2026-12-30 04:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/photo\/bangladesh\/tjw0o6hsqn",
         "category": "bangladesh"
+    },
+    {
+        "title": "বৃহস্পতিবার এলেই জমে ওঠে ডুমুরিয়ার গরুর হাট",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-29\/swedebfn\/cow-hut.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-30 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/sruw8hrhmy",
+        "category": "bangladesh"
+    },
+    {
+        "title": "৮৮ বছর ধরে মিষ্টির ব্যবসায় তিন প্রজন্ম",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-29\/a62hyl0x\/tangail%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7%E0%A7%A7.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-30 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/hliky4qabo",
+        "category": "জেলা"
+    },
+    {
+        "title": "রাস্তা নির্মাণের জন্য মসজিদ ভাঙা কি বৈধ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-30\/fi6ftxt5\/2592CAB2-B47B-4D73-BAB3-8FDB32FB0AEC.jpeg",
+        "source": "Prothom Alo",
+        "time": "2026-12-30 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/religion\/islam\/l6wkp23s7j",
+        "category": "ইসলাম"
     },
     {
         "title": "বছরজুড়ে বিশ্ব ফ্যাশনে দাপট দেখিয়েছে যে ৩ প্রিন্ট",
@@ -534,14 +542,6 @@
         "time": "2026-12-30 03:42:26",
         "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/capital\/2twf3us7aq",
         "category": "রাজধানী"
-    },
-    {
-        "title": "বায়ুদূষণে আজ ঢাকাকে ছাড়িয়ে গেছে আশপাশের ৩ শহর",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-20\/6j94tiw3\/Air.jpeg",
-        "source": "Prothom Alo",
-        "time": "2026-12-30 03:35:06",
-        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/environment\/qjgc4axz8u",
-        "category": "পরিবেশ"
     },
     {
         "title": "‘ঝগড়া কি জানতামই না, চিত্রনাট্য পড়ে ঝগড়া শিখেছি’",
