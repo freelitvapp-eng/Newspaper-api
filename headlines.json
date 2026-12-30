@@ -320,7 +320,7 @@
         "category": "জেলা"
     },
     {
-        "title": "উপবৃত্তি প্রদান কার্যক্রমের উদ্বোধন করলেন প্রধানমন্ত্রী",
+        "title": "খালেদা জিয়ার উপবৃত্তি নীতি বিশ্বের অন্যান্য দেশেও ছড়িয়ে পড়েছে: প্রধানমন্ত্রী",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-30\/uxm0u6ex\/PM-inaugurates.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-30 06:33:59",
@@ -480,14 +480,6 @@
         "category": "শিল্প"
     },
     {
-        "title": "ফাঁসির মঞ্চে অবিচল সাদ্দামের সঙ্গে অসদাচরণ করেন দায়িত্বরত কর্মকর্তারা",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2024-07\/ec2c2a37-9a0b-4135-8904-153cdf40212d\/Saddam%20Hussein.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-30 05:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/middle-east\/5m10aanu6s",
-        "category": "মধ্যপ্রাচ্য"
-    },
-    {
         "title": "ক্রিপ্টোগ্রাফি ভাঙার চেষ্টা ঠেকাতে জেমিনাইতে নতুন সুরক্ষাব্যবস্থা",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-29\/g8343jin\/Gemini.Reuters.png",
         "source": "Prothom Alo",
@@ -510,6 +502,14 @@
         "time": "2026-12-30 05:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/video\/international\/b4gft0ajv4",
         "category": "International"
+    },
+    {
+        "title": "ফাঁসির মঞ্চে অবিচল সাদ্দামের সঙ্গে অসদাচরণ করেন দায়িত্বরত কর্মকর্তারা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2024-07\/ec2c2a37-9a0b-4135-8904-153cdf40212d\/Saddam%20Hussein.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-30 05:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/middle-east\/5m10aanu6s",
+        "category": "মধ্যপ্রাচ্য"
     },
     {
         "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে প্রধানমন্ত্রীর শ্রদ্ধা",
@@ -536,20 +536,20 @@
         "category": "টেলিভিশন"
     },
     {
-        "title": "খালেদা জিয়াকে কারাগারে অপ্রয়োজনীয় ওষুধের মাত্রাতিরিক্ত প্রয়োগ হয়েছিল",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2024-11-27\/ibfrhku8\/%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A6%E0%A6%BE%20%E0%A6%9C%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE.jpg",
-        "source": "Prothom Alo",
-        "time": "2026-12-30 03:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/politics\/qolivw30rr",
-        "category": "রাজনীতি"
-    },
-    {
         "title": "৩০ ডিসেম্বর হোক ‘বেগম খালেদা জিয়া দিবস’",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-29\/kq5nu49a\/Khaleda-12.jpg",
         "source": "Prothom Alo",
         "time": "2026-12-30 03:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/g3d7l43ss1",
         "category": "কলাম"
+    },
+    {
+        "title": "খালেদা জিয়াকে কারাগারে অপ্রয়োজনীয় ওষুধের মাত্রাতিরিক্ত প্রয়োগ হয়েছিল",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2024-11-27\/ibfrhku8\/%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A6%E0%A6%BE%20%E0%A6%9C%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE.jpg",
+        "source": "Prothom Alo",
+        "time": "2026-12-30 03:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/politics\/qolivw30rr",
+        "category": "রাজনীতি"
     },
     {
         "title": "অর্থনৈতিক আধুনিকায়নে বিশ্বের জন্য খালেদা জিয়া দৃষ্টান্ত",
@@ -576,20 +576,20 @@
         "category": "রাজনীতি"
     },
     {
-        "title": "দেশনেত্রী খালেদা জিয়া একটি নাম, একটি ইতিহাস",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-29\/ldnyqv1p\/Khaleda-Zia.png",
-        "source": "Prothom Alo",
-        "time": "2026-12-30 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/memoir\/2wml8ohrh0",
-        "category": "স্মরণ"
-    },
-    {
         "title": "অন্য খালেদা জিয়া, অনন্য খালেদা জিয়া",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2024-08-06\/up7mfxlk\/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0%20%E0%A6%9A%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%B8%E0%A6%A8%20%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A6%E0%A6%BE%20%E0%A6%9C%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE",
         "source": "Prothom Alo",
         "time": "2026-12-30 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/kd8dwfohq7",
         "category": "বাংলাদেশ"
+    },
+    {
+        "title": "দেশনেত্রী খালেদা জিয়া একটি নাম, একটি ইতিহাস",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-29\/ldnyqv1p\/Khaleda-Zia.png",
+        "source": "Prothom Alo",
+        "time": "2026-12-30 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/memoir\/2wml8ohrh0",
+        "category": "স্মরণ"
     },
     {
         "title": "রাজনীতির মঞ্চে এক স্বতন্ত্র ব্যক্তিত্ব খালেদা জিয়া",
