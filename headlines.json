@@ -1,9 +1,9 @@
 [
     {
-        "title": "ইতিহাসের পাতায় ১ জানুয়ারি আলোচিত কী ঘটেছিল?",
+        "title": "ইতিহাসের পাতায় খ্রিষ্টীয় নববর্ষের প্রথম দিনে আলোচিত কী ঘটেছিল?",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2027\/01\/01\/19384aacef239cce3e5b41f8bf0e2982-6b3718e856dea.jpg?jadewits_media_id=331250",
         "source": "Ittefaq",
-        "time": "2027-01-01 03:10:12",
+        "time": "2027-01-01 03:15:56",
         "newsUrl": "https:\/\/www.ittefaq.com.bd\/829209\/%E0%A6%87%E0%A6%A4%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A7%A7-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A7%80-%E0%A6%98%E0%A6%9F%E0%A7%87%E0%A6%9B%E0%A6%BF%E0%A6%B2",
         "category": "অন্যান্য"
     },
@@ -24,14 +24,6 @@
         "category": "সারাদেশ"
     },
     {
-        "title": "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/ibghcnvk\/WEB.jpg",
-        "source": "Prothom Alo",
-        "time": "2027-01-01 03:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/md5p6bsnjx",
-        "category": "bangladesh"
-    },
-    {
         "title": "ওয়ানডে বিশ্বকাপ, এশিয়া কাপ, নারী বিশ্বকাপ ফুটবল, অ্যাশেজ—২০২৭ সালে চোখ রাখবেন আরও যত টুর্নামেন্টে",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-07-22\/nk5dcskt\/trophy.jpg",
         "source": "Prothom Alo",
@@ -46,6 +38,14 @@
         "time": "2027-01-01 03:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/politics\/50thxatrkq",
         "category": "রাজনীতি"
+    },
+    {
+        "title": "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/ibghcnvk\/WEB.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 03:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/md5p6bsnjx",
+        "category": "bangladesh"
     },
     {
         "title": "বিজ্ঞানী যখন পালান!",
@@ -200,14 +200,6 @@
         "category": "international"
     },
     {
-        "title": "২০২৭ সাল কোন রাশির জাতকের কেমন যাবে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/j8n29ps1\/2027-Rashi-2.jpg",
-        "source": "Prothom Alo",
-        "time": "2027-01-01 02:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/horoscope\/eyol8alglg",
-        "category": "রাশি"
-    },
-    {
         "title": "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/22pbdv5v\/cb7c7968-6c5c-4df5-af13-69635e24bdf0.jpg",
         "source": "Prothom Alo",
@@ -254,6 +246,14 @@
         "time": "2027-01-01 02:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/world\/asia\/mjykfhknc8",
         "category": "এশিয়া"
+    },
+    {
+        "title": "২০২৭ সাল কোন রাশির জাতকের কেমন যাবে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/j8n29ps1\/2027-Rashi-2.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 02:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/horoscope\/eyol8alglg",
+        "category": "রাশি"
     },
     {
         "title": "নিরাপত্তা, মর্যাদা ও স্বস্তির আকাঙ্ক্ষা",
@@ -328,20 +328,20 @@
         "category": "কুশল"
     },
     {
-        "title": "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-07\/w15h326i\/WhatsApp-Image-2026-11-07-at-10.45.41-PM.jpeg",
-        "source": "Prothom Alo",
-        "time": "2027-01-01 01:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/aibi9nxfky",
-        "category": "বিনোদন"
-    },
-    {
         "title": "প্রতিদিন সকালে ঘুম থেকে উঠে যে একটি কাজ জীবন বদলে দিতে পারে",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-30\/vtmha932\/success.png",
         "source": "Prothom Alo",
         "time": "2027-01-01 01:00:00",
         "newsUrl": "https:\/\/www.kishoralo.com\/feature\/xbnbgoecwy",
         "category": "feature"
+    },
+    {
+        "title": "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-11-07\/w15h326i\/WhatsApp-Image-2026-11-07-at-10.45.41-PM.jpeg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 01:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/aibi9nxfky",
+        "category": "বিনোদন"
     },
     {
         "title": "আমদানিনির্ভর পণ্য দেশে উৎপাদনের উৎসাহ দিতে হবে: আমীর আলিহোসাইন",
