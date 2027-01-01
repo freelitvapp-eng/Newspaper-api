@@ -8,20 +8,12 @@
         "category": "বিশ্ব সংবাদ"
     },
     {
-        "title": "সীমান্তে হাসিনা: ভারত সব ডিম এক ঝুড়িতে রেখে যে বিপদ ডেকে আনছে ",
+        "title": "সীমান্তে হাসিনা: ভারত সব ডিম এক ঝুড়িতে রেখে বিপদ তৈরি করছে ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/4ox3rxwo\/uimage-2026-12-31T172503.442.jpg",
         "source": "Prothom Alo",
         "time": "2027-01-01 09:04:36",
         "newsUrl": "https:\/\/www.prothomalo.com\/opinion\/column\/0zn021kcw1",
         "category": "কলাম"
-    },
-    {
-        "title": "ভারতের গণতন্ত্র সবল নাকি দুর্বল হচ্ছে, রাষ্ট্রদূত আর বিশ্লেষকের বিতর্কে কী বেরিয়ে আসছে",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-01\/be03eh9l\/2026-11-01T230401Z2096437360RC2VEOA2JMVYRTRMADP3INDIA-POLITICS.JPG.webp",
-        "source": "Prothom Alo",
-        "time": "2027-01-01 09:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/world\/india\/4il014j102",
-        "category": "ভারত"
     },
     {
         "title": "তাকালেই কি বদলে যায় বাস্তবতা",
@@ -30,6 +22,14 @@
         "time": "2027-01-01 09:00:00",
         "newsUrl": "https:\/\/www.bigganchinta.com\/physics\/u1x9j5hshs",
         "category": "physics"
+    },
+    {
+        "title": "ভারতের গণতন্ত্র সবল নাকি দুর্বল হচ্ছে, রাষ্ট্রদূত আর বিশ্লেষকের বিতর্কে কী বেরিয়ে আসছে",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-01\/be03eh9l\/2026-11-01T230401Z2096437360RC2VEOA2JMVYRTRMADP3INDIA-POLITICS.JPG.webp",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 09:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/world\/india\/4il014j102",
+        "category": "ভারত"
     },
     {
         "title": "মস্কো ফিল্ম ফেস্টিভ্যাল থেকে 'যাপিত জীবন': সারা বছর নানা লুকে আলো ছড়িয়েছেন ভাবনা ",
@@ -216,14 +216,6 @@
         "category": "খেলা"
     },
     {
-        "title": "মাচা তিরামিসুর রেসিপি",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/wzfjn7mm\/040A7884.JPG",
-        "source": "Prothom Alo",
-        "time": "2027-01-01 08:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/recipe\/8y88dpjy60",
-        "category": "রসনা"
-    },
-    {
         "title": "জুমার দিনে সুরা কাহাফ: ৪ ফিতনা থেকে বাঁচার ব্যবস্থাপত্র",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/fn63kl9q\/pexels-noval-36519879.jpg",
         "source": "Prothom Alo",
@@ -238,6 +230,14 @@
         "time": "2027-01-01 08:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/entertainment\/bollywood\/k1wwrq55c0",
         "category": "বলিউড"
+    },
+    {
+        "title": "মাচা তিরামিসুর রেসিপি",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/wzfjn7mm\/040A7884.JPG",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 08:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/lifestyle\/recipe\/8y88dpjy60",
+        "category": "রসনা"
     },
     {
         "title": "যুক্তরাষ্ট্রে কিশোরী হত্যার অভিযোগে ৫৬ বছর পর ৭৫ বছর বয়সী ব্যক্তি গ্রেপ্তার",
@@ -632,14 +632,6 @@
         "category": "ক্রিকেট"
     },
     {
-        "title": "২০২৭ সালে কোন কোন বড় খেলা দেখবেন, এক নজরে পুরো বছরের সূচি",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-07-22\/nk5dcskt\/trophy.jpg",
-        "source": "Prothom Alo",
-        "time": "2027-01-01 03:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/e13msrju51",
-        "category": "খেলা"
-    },
-    {
         "title": "পরিযায়ী পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/ibghcnvk\/WEB.jpg",
         "source": "Prothom Alo",
@@ -648,11 +640,11 @@
         "category": "bangladesh"
     },
     {
-        "title": "‘কিড মেসি’ গ্যাব্রিয়েল এখন রিয়াল মাদ্রিদের",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-01\/vsvcd0y3\/ND-JJGABRIEL-GettyImages-2271231275.webp",
+        "title": "২০২৭ সালে কোন কোন বড় খেলা দেখবেন, এক নজরে পুরো বছরের সূচি",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-07-22\/nk5dcskt\/trophy.jpg",
         "source": "Prothom Alo",
-        "time": "2027-01-01 02:57:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/f6uzwk60v0",
+        "time": "2027-01-01 03:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/e13msrju51",
         "category": "খেলা"
     },
     {
