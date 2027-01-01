@@ -16,6 +16,14 @@
         "category": "বিশ্ব সংবাদ"
     },
     {
+        "title": "‘মাসের শুরুতে এক হিসাব করি, মাসের শেষ দিকে এসে আর তা মেলে না’ ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-01\/w9kd6yhp\/Runa.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 05:09:08",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/g19hgbdzc5",
+        "category": "জেলা"
+    },
+    {
         "title": "১২৮ বছর পর অলিম্পিকে ক্রিকেট, সরাসরি খেলবে ৫ দেশ ",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2027\/01\/01\/a125dbe98f73a302df368c32a98edfdf-6b37349d76328.jpg?jadewits_media_id=331270",
         "source": "Ittefaq",
@@ -168,20 +176,12 @@
         "category": "treatise"
     },
     {
-        "title": "হামের প্রাদুর্ভাব কি নতুন বছরেও থাকবে?",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/mg1o7ir9\/WEB-Recovered.jpg",
+        "title": "বিশ্বকাপের বছরে সর্বোচ্চটা দেওয়ার প্রতিশ্রুতি",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/9w0pg5pm\/SROY7767.jpg",
         "source": "Prothom Alo",
         "time": "2027-01-01 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/z7et4ojtiu",
-        "category": "bangladesh"
-    },
-    {
-        "title": "হামের প্রাদুর্ভাব কি নতুন বছরেও থাকবে?",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/mg1o7ir9\/WEB-Recovered.jpg",
-        "source": "Prothom Alo",
-        "time": "2027-01-01 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/i77zqt3v5r",
-        "category": "bangladesh"
+        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/x793l0p5su",
+        "category": "ক্রিকেট"
     },
     {
         "title": "চা-বাগানের নারীদের নীরব সংকটে পাশে আছে তরুণদের ‘নির্ভয়া’",
@@ -208,12 +208,20 @@
         "category": "feature"
     },
     {
-        "title": "বিশ্বকাপের বছরে সর্বোচ্চটা দেওয়ার প্রতিশ্রুতি",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/9w0pg5pm\/SROY7767.jpg",
+        "title": "হামের প্রাদুর্ভাব কি নতুন বছরেও থাকবে?",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/mg1o7ir9\/WEB-Recovered.jpg",
         "source": "Prothom Alo",
         "time": "2027-01-01 04:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/sports\/cricket\/x793l0p5su",
-        "category": "ক্রিকেট"
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/z7et4ojtiu",
+        "category": "bangladesh"
+    },
+    {
+        "title": "হামের প্রাদুর্ভাব কি নতুন বছরেও থাকবে?",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/mg1o7ir9\/WEB-Recovered.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 04:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/i77zqt3v5r",
+        "category": "bangladesh"
     },
     {
         "title": "মাশুল না বাড়িয়ে বছরে ৫০ হাজার কোটি টাকা বাড়তি রাজস্ব আদায়ের পরিকল্পনা",
@@ -296,20 +304,20 @@
         "category": "জেলা"
     },
     {
-        "title": "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/ibghcnvk\/WEB.jpg",
-        "source": "Prothom Alo",
-        "time": "2027-01-01 03:00:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/md5p6bsnjx",
-        "category": "bangladesh"
-    },
-    {
         "title": "ওয়ানডে বিশ্বকাপ, এশিয়া কাপ, নারী বিশ্বকাপ ফুটবল, অ্যাশেজ—২০২৭ সালে চোখ রাখবেন আরও যত টুর্নামেন্টে",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-07-22\/nk5dcskt\/trophy.jpg",
         "source": "Prothom Alo",
         "time": "2027-01-01 03:00:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/sports\/e13msrju51",
         "category": "খেলা"
+    },
+    {
+        "title": "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/ibghcnvk\/WEB.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 03:00:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/video\/bangladesh\/md5p6bsnjx",
+        "category": "bangladesh"
     },
     {
         "title": "বিজ্ঞানী যখন পালান!",
@@ -510,14 +518,6 @@
         "time": "2027-01-01 01:20:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/business\/economics\/utwk0x1f9c",
         "category": "অর্থনীতি"
-    },
-    {
-        "title": "জ্বালানি সমস্যা সমাধানে পথনকশা দরকার: একে আজাদ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/ttvpsit7\/A.K.jpg",
-        "source": "Prothom Alo",
-        "time": "2027-01-01 01:10:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/business\/analysis\/c7vnsvx341",
-        "category": "বিশ্লেষণ"
     },
     {
         "title": "নতুন বছরের শুরুতেই গুরুত্ব দিন সুস্থ জীবনের এই নীরব চাবিকাঠিকে",
