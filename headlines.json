@@ -40,6 +40,14 @@
         "category": "বিশ্ব সংবাদ"
     },
     {
+        "title": "জেলেদের চাল দেওয়া নিয়ে বিরোধ থেকে বিএনপির দুই পক্ষের সংঘর্ষ, দলীয় কার্যালয় ভাঙচুর",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-02\/xl1gl99p\/bholadh059220270102img-20270102-wa0026.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-02 12:12:14",
+        "newsUrl": "https:\/\/www.prothomalo.com\/bangladesh\/district\/fvy61f7mdo",
+        "category": "জেলা"
+    },
+    {
         "title": "আজ সেমিফাইনাল ৪ জানুয়ারির পর ফাইনাল: হামিদুর রহমান আযাদ",
         "imageUrl": "https:\/\/cdn.ittefaqbd.com\/contents\/cache\/images\/300x300x1\/uploads\/media\/2027\/01\/02\/2ff25dc30c0948eb32c7c4af4e1d9bdb-6b38e977df07f.jpg?jadewits_media_id=331524",
         "source": "Ittefaq",
@@ -520,30 +528,6 @@
         "category": "glimpse"
     },
     {
-        "title": "আপনি বাংলায় বলবেন, বিদেশিরা শুনবেন ইংরেজিতে...",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-02\/80vgzsl8\/DailyAI085.jpg",
-        "source": "Prothom Alo",
-        "time": "2027-01-02 08:15:00",
-        "newsUrl": "https:\/\/www.prothomalo.com\/technology\/artificial-intelligence\/115jdnlm89",
-        "category": "এআই"
-    },
-    {
-        "title": "এনসিপির কয়েকজন নেতার কর্মকাণ্ড নিয়ে প্রশ্ন, এবার ‘হার্ডলাইনে’ যাচ্ছে দলটি",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-28\/31vnidgf\/Pathok-Somabesh.jpg",
-        "source": "Prothom Alo",
-        "time": "2027-01-02 08:14:28",
-        "newsUrl": "https:\/\/www.prothomalo.com\/politics\/228a7rwftu",
-        "category": "রাজনীতি"
-    },
-    {
-        "title": "এসএসসি পরীক্ষা ২০২৭। অনুচ্ছেদ রচনায় নিয়ম ১১টি, নম্বর ১০ ",
-        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-01\/2p3l9s05\/Parasona.PNG",
-        "source": "Prothom Alo",
-        "time": "2027-01-02 08:11:08",
-        "newsUrl": "https:\/\/www.prothomalo.com\/education\/examination\/awb71jqbwi",
-        "category": "পরীক্ষা"
-    },
-    {
         "title": "উষ্ণ হচ্ছে ডিসেম্বর, জানুয়ারি মাসেও কম শীতের পূর্বাভাস ",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-01\/zycqdll8\/Screenshot-2027-01-02-035715.png",
         "source": "Prothom Alo",
@@ -616,6 +600,30 @@
         "category": "মধ্যপ্রাচ্য"
     },
     {
+        "title": "নিশ্চিত হতে চাই, সরকার আন্তরিক",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-01\/hsxj6cw2\/Azam-J.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 11:13:25",
+        "newsUrl": "https:\/\/www.prothomalo.com\/business\/analysis\/mdbdo3cel9",
+        "category": "বিশ্লেষণ"
+    },
+    {
+        "title": "আস্থার ওপর দাঁড়াক আর্থিক ব্যবস্থা",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-01\/miram40h\/Mahbubur-Rahman.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 10:21:29",
+        "newsUrl": "https:\/\/www.prothomalo.com\/business\/economics\/aoyagxleg6",
+        "category": "অর্থনীতি"
+    },
+    {
+        "title": "সম্ভাবনার দুয়ারে ওষুধশিল্প, দরকার পাঁচ পদক্ষেপ",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2027-01-01\/uhagxpla\/Muktadir.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 09:19:10",
+        "newsUrl": "https:\/\/www.prothomalo.com\/business\/economics\/l2nqq5uwqi",
+        "category": "অর্থনীতি"
+    },
+    {
         "title": "২০২৭ সালে কোন কোন বড় খেলা দেখবেন, এক নজরে পুরো বছরের সূচি",
         "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-07-22\/nk5dcskt\/trophy.jpg",
         "source": "Prothom Alo",
@@ -638,6 +646,14 @@
         "time": "2027-01-01 01:30:00",
         "newsUrl": "https:\/\/www.prothomalo.com\/business\/economics\/1qerrclwzn",
         "category": "অর্থনীতি"
+    },
+    {
+        "title": "জ্বালানি সমস্যা সমাধানে পথনকশা দরকার",
+        "imageUrl": "https:\/\/media.prothomalo.com\/prothomalo-bangla\/2026-12-31\/ttvpsit7\/A.K.jpg",
+        "source": "Prothom Alo",
+        "time": "2027-01-01 01:10:00",
+        "newsUrl": "https:\/\/www.prothomalo.com\/business\/analysis\/c7vnsvx341",
+        "category": "বিশ্লেষণ"
     },
     {
         "title": "সামঞ্জস্যপূর্ণ এভিয়েশন নীতিমালা চাই ",
